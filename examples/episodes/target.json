@@ -1,0 +1,24 @@
+{
+  "scene": "00861-GLAQ4DNUx5U/GLAQ4DNUx5U.basis.glb",
+  "goal_file": "toilet-viewpoints.json.gz",
+  "object_category": "toilet",
+  "category_ids": {
+    "chair": 0,
+    "bed": 1,
+    "plant": 2,
+    "toilet": 3,
+    "tv_monitor": 4,
+    "sofa": 5
+  },
+  "start_position": [
+    1.464101791381836,
+    -1.5928866863250732,
+    -0.8001004457473755
+  ],
+  "start_rotation": [
+    0,
+    0.9997996760175845,
+    0,
+    0.020015190109842373
+  ]
+}

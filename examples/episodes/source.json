@@ -1,0 +1,10 @@
+{
+  "seed": 0,
+  "house": "houses/000000.json.gz",
+  "goal": "Toilet",
+  "start_position": [
+    32.0,
+    257.0
+  ],
+  "heading": 14.750468617030087
+}

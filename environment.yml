@@ -1,0 +1,49 @@
+name: extreme
+
+channels:
+  - conda-forge
+  - aihabitat
+
+dependencies:
+  - python=3.9
+  - cmake=3.14
+  - git
+  - habitat-sim=0.3.3
+  - withbullet
+  - headless
+  - numpy=1.26.4
+  - pillow=10.4.0
+  - unzip
+  - wget
+  - cffi
+  - setuptools<81
+  - pip
+  - pip:
+      - "habitat-lab @ git+https://github.com/facebookresearch/habitat-lab.git@v0.3.3#subdirectory=habitat-lab"
+      - "habitat-baselines @ git+https://github.com/facebookresearch/habitat-lab.git@v0.3.3#subdirectory=habitat-baselines"
+      - "cairosvg>=2.8.2"
+      - "gym>=0.22,<0.23.1"
+      - "matplotlib>=3.9"
+      - "seaborn>=0.13,<0.14"
+      - "opencv-python==4.11.0.86" 
+      - "prior>=1.0.3"
+      - "procthor @ git+https://github.com/allenai/procthor.git@0b1d518c16361e8b4fe5a4e48adfc800d4bb59ab"  # Git tag 0.0.1
+      - "shapely>=1.8,<3"
+      - "trimesh>=3.9.34,<5"
+      - "moviepy<2"
+      - "protobuf==5.28.3"
+      - "tensorboard==2.17.1"
+      - "torch==2.8.0"
+      - "torchvision==0.23.0"
+      - "transformers>=4.57.3,<5"
+      - "cca-zoo==2.6.0"
+      - "scikit-learn==1.5.2"
+      - "tyro>=0.9.32"
+      - "wandb==0.22.3"
+      - "pandas"
+      - "ai2thor==5.0.0"
+      - "scipy==1.13.1"
+      - "numba==0.60.0"
+      - "imageio"
+      - "imageio-ffmpeg"
+      - "pyyaml"

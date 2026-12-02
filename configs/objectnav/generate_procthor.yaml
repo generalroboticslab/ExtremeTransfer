@@ -1,0 +1,46 @@
+run:
+  num_houses: 100000
+  output_dir: data/objectnav/procthor-100k/train
+  gpus: [0, 1, 2, 3, 4, 5, 6, 7]
+  workers_per_gpu: 16
+  split: train
+  seed: 42  # Base for the per-house seed schedule.
+  max_attempts: 100
+  house_timeout: 3600  # Seconds per generation attempt.
+  spawn_pose_retries: 0  # Reject the house on a bad starting pose.
+
+layout:
+  interior_boundary_scale: [1.3, 1.5]  # Uniform room scale in metres.
+  max_floor_objects:  # Furnishing attempts per room. A group can contain several objects.
+    population: [1, 4, 5, 6, 7]
+    weights: [0.005, 0.01, 0.02, 0.1, 0.865]
+  room_count_weights: {4: 0.05, 5: 0.05, 6: 0.15, 7: 0.15, 8: 0.30, 10: 0.30}
+  lowfi_min_connected_fraction: 0.0  # Use AI2-THOR validation alone.
+
+modules:
+  objects:
+    P_CHOOSE_EDGE: 0.7
+    P_W1_ASSET_SKIPPED: 0.8
+    MARGIN: {middle: 0.35}  # Native edge/corner margins: {front: 0.5, back: 0, sides: 0}.
+  doors:
+    OPEN_ROOM_PADDING: 0.35
+    PADDING_IN_FRONT_OF_DOOR: 0.35
+    OPEN_ROOM_CONNECTIONS:
+      - {between: [Kitchen, LivingRoom], p: 0.75, pFrame: 0.5}
+
+furniture:
+  p_choose_corner: 0.8  # Redirect 20% of corner selections to room interiors.
+  priority_asset_types: {}  # Unchanged stock priorities, including LivingRoom: [Television, DiningTable, Sofa].
+  placement_annotations:
+    Chair: {inMiddle: true}
+    ArmChair: {inMiddle: true}
+    Sofa: {inMiddle: true}
+    DiningTable: {inMiddle: true}
+  yaw_jitter_degrees:
+    Chair: 20
+    ArmChair: 20
+    Sofa: 10
+    DiningTable: 10
+
+clutter:
+  max_decorative_copies_per_receptacle: 1  # Per object type and receptacle.

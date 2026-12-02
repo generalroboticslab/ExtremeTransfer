@@ -1,0 +1,40 @@
+# @package _global_
+
+defaults:
+  - /habitat_baselines/eval@habitat_baselines.eval: collection
+  - /habitat/task/measurements@habitat.task.measurements.top_down_map: top_down_map
+  - /habitat/task/measurements@habitat.task.measurements.collisions: collisions
+  - _self_
+
+habitat:
+  dataset:
+    scenes_dir: data/scene_datasets
+  simulator:
+    scene_dataset: data/scene_datasets/hm3d_v0.2/hm3d_annotated_basis.scene_dataset_config.json
+  task:
+    measurements:
+      top_down_map:
+        type: CustomTopDownMap
+        draw_source: false
+        draw_border: false
+        draw_shortest_path: false
+        draw_view_points: false
+        draw_goal_positions: false
+        draw_goal_aabbs: false
+        fog_of_war:
+          draw: false
+  environment:
+    iterator_options:
+      group_by_scene: false
+
+habitat_baselines:
+  evaluate: true
+  evaluator:
+    _target_: extreme_transfer.integrations.collector.HabitatCollector
+  test_episode_count: -1
+  num_environments: 1
+  eval:
+    split: train
+    video_option: []
+    collect_frames: 200000
+    reset_on_collision: 5

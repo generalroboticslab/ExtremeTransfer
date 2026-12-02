@@ -1,0 +1,59 @@
+# @package _global_
+
+defaults:
+  - /benchmark/nav/pointnav: pointnav_hm3d
+  - /habitat_baselines: habitat_baselines_rl_config_base
+  - _self_
+
+habitat:
+  dataset:
+    data_path: data/pointnav/hm3d/v1/{split}/{split}.json.gz
+  gym:
+    obs_keys: [rgb, pointgoal_with_gps_compass]
+
+habitat_baselines:
+  trainer_name: ver
+  evaluate: false
+  load_resume_state_config: false
+  num_environments: 32
+  num_updates: -1
+  total_num_steps: 75e6
+  num_checkpoints: 100
+  log_interval: 25
+  tensorboard_dir: runs/pointnav-target
+  checkpoint_folder: checkpoints/pointnav-target
+  video_dir: videos/pointnav-target
+  writer_type: wb
+  force_torch_single_threaded: true
+  eval:
+    video_option: [disk]
+  rl:
+    policy:
+      main_agent:
+        name: MyPointNavResNetPolicy
+    ppo:
+      clip_param: 0.2
+      ppo_epoch: 2
+      num_mini_batch: 2
+      value_loss_coef: 0.5
+      entropy_coef: 0.01
+      lr: 2.5e-4
+      eps: 1e-5
+      max_grad_norm: 0.5
+      num_steps: 128
+      hidden_size: 512
+      use_gae: true
+      gamma: 0.99
+      tau: 0.95
+      use_linear_clip_decay: true
+      use_linear_lr_decay: true
+      reward_window_size: 3
+    ddppo:
+      backbone: resnet50
+      rnn_type: LSTM
+      num_recurrent_layers: 2
+      train_encoder: true
+      pretrained: false
+      pretrained_encoder: false
+      reset_critic: true
+      distrib_backend: NCCL

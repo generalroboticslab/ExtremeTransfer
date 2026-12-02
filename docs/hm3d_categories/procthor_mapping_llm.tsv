@@ -1,0 +1,2418 @@
+hm3d_category	canonical_category	procthor_category	match_method
+,1	unknown	None	gpt-6-luna
+,4	unknown	None	gpt-6-luna
+,5	unknown	None	gpt-6-luna
+,6	unknown	None	gpt-6-luna
+/unknown/ probably decoration	unknown	None	gpt-6-luna
+acoustic panel	acoustic panel	RoomDecor	gpt-6-luna
+advertisement	advertisement	Painting	gpt-6-luna
+aemchair	armchair	ArmChair	exact
+affice chair	office chair	Chair	gpt-6-luna
+air conditioner	air conditioner	RoomDecor	gpt-6-luna
+air conditioning	air conditioning	None	gpt-6-luna
+air duct	air duct	None	gpt-6-luna
+air freshener	air freshener	SprayBottle	gpt-6-luna
+air heater	air heater	None	gpt-6-luna
+air hockey	air hockey	DiningTable	gpt-6-luna
+air purifier	air purifier	VacuumCleaner	gpt-6-luna
+air refresher	air refresher	SprayBottle	gpt-6-luna
+air vent	air vent	RoomDecor	gpt-6-luna
+air vent fan	air vent fan	None	gpt-6-luna
+air vent installation	air vent installation	None	gpt-6-luna
+aisle frame	aisle frame	RoomDecor	gpt-6-luna
+alarm	alarm	AlarmClock	gpt-6-luna
+alarm clock	alarm clock	AlarmClock	exact
+alarm control	alarm control	AlarmClock	gpt-6-luna
+alarm controller	alarm controller	AlarmClock	gpt-6-luna
+album	album	Book	gpt-6-luna
+albums	albums	Book	gpt-6-luna
+alcohol bottles	alcohol bottles	WineBottle	gpt-6-luna
+american flag	american flag	RoomDecor	gpt-6-luna
+amp	amplifier	None	gpt-6-luna
+amplifier	amplifier	None	gpt-6-luna
+antique clock	antique clock	AlarmClock	gpt-6-luna
+antique telehone	antique telephone	CellPhone	gpt-6-luna
+antique telephone	antique telephone	CellPhone	gpt-6-luna
+antlers	antlers	RoomDecor	gpt-6-luna
+apple	apple	Apple	exact
+appliance	appliance	None	gpt-6-luna
+apron	apron	Cloth	gpt-6-luna
+aquarium	aquarium	RoomDecor	gpt-6-luna
+arcade	arcade	RoomDecor	gpt-6-luna
+arcade game	arcade game	Television	gpt-6-luna
+arch	arch	RoomDecor	gpt-6-luna
+archway	archway	None	gpt-6-luna
+arm chair	armchair	ArmChair	exact
+armchair	armchair	ArmChair	exact
+armchir	armchair	ArmChair	exact
+art	picture	Painting	gpt-6-luna
+art frame	art frame	Painting	gpt-6-luna
+art piece	art piece	Painting	gpt-6-luna
+art work	artwork	Painting	gpt-6-luna
+art/clutter	art/clutter	RoomDecor	gpt-6-luna
+art/muscle shell	art/muscle shell	RoomDecor	gpt-6-luna
+art/statue	art/statue	Statue	gpt-6-luna
+artframe	art frame	Painting	gpt-6-luna
+artwork	artwork	Painting	gpt-6-luna
+artwork frame	artwork frame	Painting	gpt-6-luna
+ashtray	ashtray	Bowl	gpt-6-luna
+attic door	attic door	None	gpt-6-luna
+attic entrance	attic entrance	None	gpt-6-luna
+attic hatch	attic hatch	None	gpt-6-luna
+audio cable	audio cable	None	gpt-6-luna
+audio cables	audio cables	None	gpt-6-luna
+audio player	audio player	CellPhone	gpt-6-luna
+axe	axe	Knife	gpt-6-luna
+baby chair	baby chair	Chair	gpt-6-luna
+baby changing station	baby changing station	Dresser	gpt-6-luna
+baby changing table	baby changing table	Dresser	gpt-6-luna
+baby seat	baby seat	Chair	gpt-6-luna
+backpack	backpack	GarbageBag	gpt-6-luna
+backrest	backrest	Chair	gpt-6-luna
+backsplash	backsplash	CounterTop	gpt-6-luna
+bad	unknown	None	gpt-6-luna
+badside cabinet	bedside cabinet	SideTable	gpt-6-luna
+bag	bag	GarbageBag	gpt-6-luna
+bag with sheets	bag with sheets	LaundryHamper	gpt-6-luna
+bag with something	bag with something	GarbageBag	gpt-6-luna
+bags	bags	GarbageBag	gpt-6-luna
+balcony	balcony	None	gpt-6-luna
+balcony railing	balcony railing	RoomDecor	gpt-6-luna
+balcony reiling	balcony railing	RoomDecor	gpt-6-luna
+balk	ball	BasketBall	gpt-6-luna
+ball	ball	BasketBall	gpt-6-luna
+ball chair	ball chair	ArmChair	gpt-6-luna
+ball pool	ball pool	BasketBall	gpt-6-luna
+ball pouffe	ball pouffe	Ottoman	gpt-6-luna
+balustrade	balustrade	None	gpt-6-luna
+banister	banister	RoomDecor	gpt-6-luna
+banner	banner	RoomDecor	gpt-6-luna
+bar	bar	CounterTop	gpt-6-luna
+bar cabinet	bar cabinet	ShelvingUnit	gpt-6-luna
+bar chair	bar chair	Stool	gpt-6-luna
+bar soap	bar soap	SoapBar	gpt-6-luna
+barbecue	barbecue	None	gpt-6-luna
+barbell	barbell	Dumbbell	gpt-6-luna
+barrel	barrel	GarbageCan	gpt-6-luna
+bascet	basket	LaundryHamper	gpt-6-luna
+base	base	RoomDecor	gpt-6-luna
+baseball bat	baseball bat	BaseballBat	exact
+baseball cap	baseball cap	Cloth	gpt-6-luna
+baseboard	baseboard	RoomDecor	gpt-6-luna
+basin	basin	Sink	gpt-6-luna
+basin faucet	basin faucet	Faucet	gpt-6-luna
+basket	basket	LaundryHamper	gpt-6-luna
+basket /w books	basket with books	Box	gpt-6-luna
+basket of fruits	basket of fruits	Bowl	gpt-6-luna
+basket of something	basket of something	LaundryHamper	gpt-6-luna
+basket of towels	basket of towels	LaundryHamper	gpt-6-luna
+basket with books	basket with books	Box	gpt-6-luna
+basket with clothes	basket with clothes	LaundryHamper	gpt-6-luna
+basket wqith clothes	basket with clothes	LaundryHamper	gpt-6-luna
+basketball hoop	basketball hoop	BasketBall	gpt-6-luna
+basketballs	basketballs	BasketBall	gpt-6-luna
+baskets	baskets	Box	gpt-6-luna
+bat tube	bath tub	Sink	gpt-6-luna
+bath	bath	Sink	gpt-6-luna
+bath bar	bath bar	SoapBar	gpt-6-luna
+bath cabinet	bath cabinet	Dresser	gpt-6-luna
+bath carpet	bath carpet	Cloth	gpt-6-luna
+bath cosmetics	bath cosmetics	SoapBottle	gpt-6-luna
+bath curtain	bath curtain	Cloth	gpt-6-luna
+bath curtain bar	bath curtain bar	RoomDecor	gpt-6-luna
+bath dial	bath dial	Faucet	gpt-6-luna
+bath door	bath door	RoomDecor	gpt-6-luna
+bath door frame	bath door frame	None	gpt-6-luna
+bath faucet	bath faucet	Faucet	gpt-6-luna
+bath floor	bath floor	None	gpt-6-luna
+bath grab bar	bath grab bar	None	gpt-6-luna
+bath hanger	bath hanger	ShelvingUnit	gpt-6-luna
+bath mat	bath mat	Cloth	gpt-6-luna
+bath shelf	bath shelf	ShelvingUnit	gpt-6-luna
+bath shower	bath shower	Faucet	gpt-6-luna
+bath side table	bath side table	SideTable	gpt-6-luna
+bath sink	bath sink	Sink	gpt-6-luna
+bath tap	bath tap	Faucet	gpt-6-luna
+bath towel	bath towel	Cloth	gpt-6-luna
+bath towels	bath towels	Cloth	gpt-6-luna
+bath tub	bath tub	Sink	gpt-6-luna
+bath tube	bath tub	Sink	gpt-6-luna
+bath utensil	bath utensil	SoapBar	gpt-6-luna
+bath wall	bath wall	RoomDecor	gpt-6-luna
+bathmat	bathmat	Cloth	gpt-6-luna
+bathrobe	bathrobe	Cloth	gpt-6-luna
+bathroom  mat	bathroom mat	Cloth	gpt-6-luna
+bathroom accessory	bathroom accessory	RoomDecor	gpt-6-luna
+bathroom art	bathroom art	Painting	gpt-6-luna
+bathroom cabinet	bathroom cabinet	ShelvingUnit	gpt-6-luna
+bathroom cabinet door	bathroom cabinet door	ShelvingUnit	gpt-6-luna
+bathroom cabinet drawer	bathroom cabinet drawer	Dresser	gpt-6-luna
+bathroom cabint	bathroom cabinet	ShelvingUnit	gpt-6-luna
+bathroom counter	bathroom counter	CounterTop	gpt-6-luna
+bathroom floor	bathroom floor	None	gpt-6-luna
+bathroom glass	bathroom glass	Cup	gpt-6-luna
+bathroom mat	bathroom mat	Cloth	gpt-6-luna
+bathroom mirror	mirror	RoomDecor	gpt-6-luna
+bathroom rug	bathroom rug	Cloth	gpt-6-luna
+bathroom shelf	bathroom shelf	ShelvingUnit	gpt-6-luna
+bathroom stuff	bathroom stuff	RoomDecor	gpt-6-luna
+bathroom towel	bathroom towel	Cloth	gpt-6-luna
+bathroom utencills	bathroom utensils	None	gpt-6-luna
+bathroom utencils	bathroom utensil	Plunger	gpt-6-luna
+bathroom utensil	bathroom utensil	Plunger	gpt-6-luna
+bathroom utensils	bathroom utensils	None	gpt-6-luna
+bathroom wall	bathroom wall	RoomDecor	gpt-6-luna
+bathroom window	bathroom window	RoomDecor	gpt-6-luna
+bathtub	bathtub	Sink	gpt-6-luna
+bathtub knob	bathtub knob	Faucet	gpt-6-luna
+bathtub platform	bathtub platform	CounterTop	gpt-6-luna
+bathtub tap	bathtub tap	Faucet	gpt-6-luna
+bathtub utensil	bathtub utensil	Sink	gpt-6-luna
+bathtube	bathtub	Sink	gpt-6-luna
+batroom art	bathroom art	Painting	gpt-6-luna
+beam	beam	None	gpt-6-luna
+bean bag chair	bean bag chair	ArmChair	gpt-6-luna
+beanbag	beanbag	ArmChair	gpt-6-luna
+beanbag chair	beanbag chair	ArmChair	gpt-6-luna
+bed	bed	Bed	exact
+bed base	bed base	Bed	gpt-6-luna
+bed cabinet	bed cabinet	SideTable	gpt-6-luna
+bed cabinet lamp	bed cabinet lamp	DeskLamp	gpt-6-luna
+bed comforter	bed comforter	Cloth	gpt-6-luna
+bed curtain	bed curtain	Cloth	gpt-6-luna
+bed for pet	bed for pet	DogBed	gpt-6-luna
+bed frame	bedframe	Bed	gpt-6-luna
+bed ladder	bed ladder	Stool	gpt-6-luna
+bed lamp	bedside lamp	DeskLamp	gpt-6-luna
+bed light	bed light	DeskLamp	gpt-6-luna
+bed sheet	bed sheet	Cloth	gpt-6-luna
+bed small	bed small	Bed	gpt-6-luna
+bed stand	bed stand	SideTable	gpt-6-luna
+bed table	bed table	SideTable	gpt-6-luna
+bedding	bedding	Cloth	gpt-6-luna
+bedframe	bedframe	Bed	gpt-6-luna
+bedpost	bedpost	Bed	gpt-6-luna
+bedroom ceiling	bedroom ceiling	RoomDecor	gpt-6-luna
+bedroom table	bedroom table	SideTable	gpt-6-luna
+bedside cabinet	bedside cabinet	SideTable	gpt-6-luna
+bedside cabinet door	bedside cabinet door	SideTable	gpt-6-luna
+bedside cabinet drawer	bedside cabinet drawer	SideTable	gpt-6-luna
+bedside lamp	bedside lamp	DeskLamp	gpt-6-luna
+bedside table	bedside table	SideTable	gpt-6-luna
+beer crate	beer crate	Box	gpt-6-luna
+bell	bell	TableTopDecor	gpt-6-luna
+belt	belt	Cloth	gpt-6-luna
+bench	bench	Chair	gpt-6-luna
+beside table	bedside table	SideTable	gpt-6-luna
+beverage dispenser	beverage dispenser	CoffeeMachine	gpt-6-luna
+bicycle	bicycle	Cart	gpt-6-luna
+bicycle helmet	bicycle helmet	None	gpt-6-luna
+bicycle helmets	bicycle helmets	None	gpt-6-luna
+bidet	bidet	Toilet	gpt-6-luna
+big bag	big bag	GarbageBag	gpt-6-luna
+bike	bicycle	Cart	gpt-6-luna
+billiard balls	billiard balls	BasketBall	gpt-6-luna
+billiard cue	billiard cue	BaseballBat	gpt-6-luna
+billiard cues	billiard cues	BaseballBat	gpt-6-luna
+bin	bin	GarbageCan	gpt-6-luna
+binder	binder	Book	gpt-6-luna
+binders	binders	Book	gpt-6-luna
+birdhouse	birdhouse	RoomDecor	gpt-6-luna
+blackboard	blackboard	RoomDecor	gpt-6-luna
+blanket	blanket	Cloth	gpt-6-luna
+blanket basket	blanket basket	LaundryHamper	gpt-6-luna
+blankets	blankets	Cloth	gpt-6-luna
+blind	blinds	RoomDecor	gpt-6-luna
+blinder	blinds	RoomDecor	gpt-6-luna
+blinds	blinds	RoomDecor	gpt-6-luna
+blouse	blouse	Cloth	gpt-6-luna
+board	board	TableTopDecor	gpt-6-luna
+board game	board game	Box	gpt-6-luna
+board games	board games	Box	gpt-6-luna
+board with keys	board with keys	Desktop	gpt-6-luna
+boards	boards	RoomDecor	gpt-6-luna
+boat model	boat model	TableTopDecor	gpt-6-luna
+boiler	boiler	Kettle	gpt-6-luna
+bojler	boiler	Kettle	gpt-6-luna
+bonsai tree	bonsai tree	HousePlant	gpt-6-luna
+book	book	Book	exact
+book cabinet	book cabinet	ShelvingUnit	gpt-6-luna
+book display	book display	ShelvingUnit	gpt-6-luna
+book rack	book rack	ShelvingUnit	gpt-6-luna
+book shape	bookshelf	ShelvingUnit	gpt-6-luna
+book shelf	bookshelf	ShelvingUnit	gpt-6-luna
+bookcase	bookshelf	ShelvingUnit	gpt-6-luna
+books	book	Book	exact
+bookshelf	bookshelf	ShelvingUnit	gpt-6-luna
+bookstand	bookstand	ShelvingUnit	gpt-6-luna
+bootles	bottles	Bottle	gpt-6-luna
+boots	boots	Boots	exact
+bottle	bottle	Bottle	exact
+bottle dispenser	bottle dispenser	SoapBottle	gpt-6-luna
+bottle of  soap	bottle of soap	SoapBottle	gpt-6-luna
+bottle of detergent	bottle of detergent	SoapBottle	gpt-6-luna
+bottle of soap	bottle of soap	SoapBottle	gpt-6-luna
+bottle of water	bottle of water	Bottle	gpt-6-luna
+bottle of wine	bottle of wine	WineBottle	gpt-6-luna
+bottle opener	bottle opener	Knife	gpt-6-luna
+bottlels	bottles	Bottle	gpt-6-luna
+bottles	bottles	Bottle	gpt-6-luna
+bottles of water	bottles of water	Bottle	gpt-6-luna
+bottles of wine	bottles of wine	WineBottle	gpt-6-luna
+bottom of stairs	bottom of stairs	None	gpt-6-luna
+bouquet	bouquet	HousePlant	gpt-6-luna
+bowl	bowl	Bowl	exact
+bowl of fruit	bowl of fruit	Bowl	gpt-6-luna
+bowl of fruits	bowl of fruits	Bowl	gpt-6-luna
+bowl of sweets	bowl of sweets	Bowl	gpt-6-luna
+bowl with sweets	bowl with sweets	Bowl	gpt-6-luna
+bowls	bowls	Bowl	gpt-6-luna
+box	box	Box	exact
+box /w books	box with books	Box	gpt-6-luna
+box /w shoes	box with shoes	Box	gpt-6-luna
+box /w toys	box with toys	Box	gpt-6-luna
+box of  tissues	box of tissues	TissueBox	gpt-6-luna
+box of food	box of food	Box	gpt-6-luna
+box of fruit	box of fruit	Box	gpt-6-luna
+box of paper	box of paper	Box	gpt-6-luna
+box of something	box of something	Box	gpt-6-luna
+box of tissue	box of tissue	TissueBox	gpt-6-luna
+box of tissues	box of tissues	TissueBox	gpt-6-luna
+box pen	box pen	Box	gpt-6-luna
+box tissues	box of tissues	TissueBox	gpt-6-luna
+box with books	box with books	Box	gpt-6-luna
+box with jewellery	box with jewelry	Box	gpt-6-luna
+box with jewelry	box with jewelry	Box	gpt-6-luna
+box with photos	box with photos	Box	gpt-6-luna
+box with shoes	box with shoes	Box	gpt-6-luna
+box with tea	box with tea	Box	gpt-6-luna
+box with toys	box with toys	Box	gpt-6-luna
+boxes	boxes	Box	gpt-6-luna
+boxes /w books	boxes with books	Box	gpt-6-luna
+boxes with books	boxes with books	Box	gpt-6-luna
+boxing ring	boxing ring	None	gpt-6-luna
+brackboard	blackboard	RoomDecor	gpt-6-luna
+bread	bread	Bread	exact
+bread bin	bread bin	Box	gpt-6-luna
+bread box	bread box	Box	gpt-6-luna
+breadbox	breadbox	Box	gpt-6-luna
+breifcase	briefcase	Box	gpt-6-luna
+bricks	bricks	Box	gpt-6-luna
+bridge	bridge	None	gpt-6-luna
+briefcase	briefcase	Box	gpt-6-luna
+brochure	brochure	Book	gpt-6-luna
+brochures	brochures	Book	gpt-6-luna
+broom	broom	VacuumCleaner	gpt-6-luna
+broom stick	broomstick	BaseballBat	gpt-6-luna
+broomstick	broomstick	BaseballBat	gpt-6-luna
+brtochure	brochure	Book	gpt-6-luna
+brush	brush	DishSponge	gpt-6-luna
+brushes	brushes	None	gpt-6-luna
+bucket	bucket	Bowl	gpt-6-luna
+buckets	buckets	GarbageCan	gpt-6-luna
+buffet	buffet	Dresser	gpt-6-luna
+bulletin board	bulletin board	RoomDecor	gpt-6-luna
+bunk bed	bunk bed	Bed	gpt-6-luna
+bureau	bureau	Desk	gpt-6-luna
+bust	bust	Statue	gpt-6-luna
+button	button	RemoteControl	gpt-6-luna
+cabidet	cabinet	ShelvingUnit	gpt-6-luna
+cabient	cabinet	ShelvingUnit	gpt-6-luna
+cabiinet	cabinet	ShelvingUnit	gpt-6-luna
+cabinet	cabinet	ShelvingUnit	gpt-6-luna
+cabinet  door	cabinet door	Dresser	gpt-6-luna
+cabinet /otherroom	cabinet /otherroom	ShelvingUnit	gpt-6-luna
+cabinet /w clutter	cabinet /w clutter	ShelvingUnit	gpt-6-luna
+cabinet /w cluttered art	cabinet /w cluttered art	ShelvingUnit	gpt-6-luna
+cabinet clutter	cabinet clutter	TableTopDecor	gpt-6-luna
+cabinet counter	cabinet counter	CounterTop	gpt-6-luna
+cabinet door	cabinet door	Dresser	gpt-6-luna
+cabinet drawer	cabinet drawer	Dresser	gpt-6-luna
+cabinet kitchen	cabinet kitchen	ShelvingUnit	gpt-6-luna
+cabinet mirror	cabinet mirror	RoomDecor	gpt-6-luna
+cabinet parts	cabinet parts	ShelvingUnit	gpt-6-luna
+cabinet table	cabinet table	SideTable	gpt-6-luna
+cable	cable	None	gpt-6-luna
+cables	cables	RoomDecor	gpt-6-luna
+cage	cage	Box	gpt-6-luna
+cailing lamp	ceiling lamp	FloorLamp	gpt-6-luna
+cair	chair	Chair	exact
+cake	cake	Bread	gpt-6-luna
+calander	calendar	RoomDecor	gpt-6-luna
+calculator	calculator	CellPhone	gpt-6-luna
+calendar	calendar	RoomDecor	gpt-6-luna
+camera	camera	CellPhone	gpt-6-luna
+camping chair	camping chair	Chair	gpt-6-luna
+can	can	Bottle	gpt-6-luna
+can of paint	can of paint	Bottle	gpt-6-luna
+canal	canal	None	gpt-6-luna
+candel	candle	Candle	exact
+candelabra	candelabra	Candle	gpt-6-luna
+candle	candle	Candle	exact
+candle holder	candle holder	TableTopDecor	gpt-6-luna
+candle stand	candle stand	Candle	gpt-6-luna
+candles	candle	Candle	exact
+candlestick	candlestick	Candle	gpt-6-luna
+canister	canister	Bottle	gpt-6-luna
+canoe	canoe	None	gpt-6-luna
+canopy	canopy	Bed	gpt-6-luna
+cans	cans	Bottle	gpt-6-luna
+cans of paint	cans of paint	Bottle	gpt-6-luna
+canvas	canvas	Painting	gpt-6-luna
+cap	cap	Cloth	gpt-6-luna
+car	car	None	gpt-6-luna
+car model	car model	TableTopDecor	gpt-6-luna
+carboard box	cardboard box	Box	gpt-6-luna
+card	card	CreditCard	gpt-6-luna
+cardboard	cardboard	Box	gpt-6-luna
+cardboard box	cardboard box	Box	gpt-6-luna
+cardboardbox	cardboard box	Box	gpt-6-luna
+carpet	carpet	RoomDecor	gpt-6-luna
+carpet roll	carpet roll	Cloth	gpt-6-luna
+cart	cart	Cart	exact
+cartboard	cardboard	Box	gpt-6-luna
+case	case	Box	gpt-6-luna
+cases	cases	Box	gpt-6-luna
+cash register	cash register	Desktop	gpt-6-luna
+casket	casket	Box	gpt-6-luna
+cassette	cassette	CD	gpt-6-luna
+cat	cat	None	gpt-6-luna
+cat bed	cat bed	DogBed	gpt-6-luna
+cat food	cat food	Bowl	gpt-6-luna
+cat food bag	cat food bag	GarbageBag	gpt-6-luna
+cat litter box	cat litter box	Box	gpt-6-luna
+cat toilet	cat toilet	Toilet	gpt-6-luna
+cat tree	cat tree	ShelvingUnit	gpt-6-luna
+cats toilet	cat toilet	Toilet	gpt-6-luna
+cd	cd	CD	exact
+cd player	cd player	CD	gpt-6-luna
+cd's	cds	CD	gpt-6-luna
+cds	cds	CD	gpt-6-luna
+cebinet	cabinet	ShelvingUnit	gpt-6-luna
+ceiiling	ceiling	None	gpt-6-luna
+ceiilng	ceiling	None	gpt-6-luna
+ceiliing	ceiling	None	gpt-6-luna
+ceiliing lamp	ceiling lamp	FloorLamp	gpt-6-luna
+ceiling	ceiling	None	gpt-6-luna
+ceiling  lamp	ceiling lamp	FloorLamp	gpt-6-luna
+ceiling  light	ceiling light	FloorLamp	gpt-6-luna
+ceiling  vent	ceiling vent	RoomDecor	gpt-6-luna
+ceiling /otheroom	ceiling	None	gpt-6-luna
+ceiling /otherroom	ceiling	None	gpt-6-luna
+ceiling air vent	ceiling vent	RoomDecor	gpt-6-luna
+ceiling arch	ceiling arch	RoomDecor	gpt-6-luna
+ceiling balk	unknown	None	gpt-6-luna
+ceiling bedroom	ceiling bedroom	RoomDecor	gpt-6-luna
+ceiling boarder	ceiling boarder	RoomDecor	gpt-6-luna
+ceiling border	ceiling border	RoomDecor	gpt-6-luna
+ceiling chasis	ceiling chassis	RoomDecor	gpt-6-luna
+ceiling chassis	ceiling chassis	RoomDecor	gpt-6-luna
+ceiling corridor	ceiling corridor	None	gpt-6-luna
+ceiling decorative lamp	ceiling decorative lamp	FloorLamp	gpt-6-luna
+ceiling dome	ceiling dome	FloorLamp	gpt-6-luna
+ceiling door	ceiling door	RoomDecor	gpt-6-luna
+ceiling duck	ceiling duct	RoomDecor	gpt-6-luna
+ceiling duct	ceiling duct	RoomDecor	gpt-6-luna
+ceiling fan	ceiling fan	FloorLamp	gpt-6-luna
+ceiling fan lamp	ceiling fan lamp	FloorLamp	gpt-6-luna
+ceiling fan vent	ceiling fan vent	RoomDecor	gpt-6-luna
+ceiling fire detector	ceiling fire detector	AlarmClock	gpt-6-luna
+ceiling fixture	ceiling fixture	FloorLamp	gpt-6-luna
+ceiling floor	ceiling floor	None	gpt-6-luna
+ceiling hanger	ceiling hanger	RoomDecor	gpt-6-luna
+ceiling ladder	ceiling ladder	None	gpt-6-luna
+ceiling lamp	ceiling lamp	FloorLamp	gpt-6-luna
+ceiling lamp hanger	ceiling lamp hanger	FloorLamp	gpt-6-luna
+ceiling lamp rail	ceiling lamp rail	FloorLamp	gpt-6-luna
+ceiling lan	ceiling fan	FloorLamp	gpt-6-luna
+ceiling light	ceiling light	FloorLamp	gpt-6-luna
+ceiling light fixture connection	ceiling light fixture connection	FloorLamp	gpt-6-luna
+ceiling llower	ceiling lower	RoomDecor	gpt-6-luna
+ceiling lower	ceiling lower	RoomDecor	gpt-6-luna
+ceiling molding	ceiling molding	RoomDecor	gpt-6-luna
+ceiling panel	ceiling panel	RoomDecor	gpt-6-luna
+ceiling pipe	ceiling pipe	None	gpt-6-luna
+ceiling pipes	ceiling pipe	None	gpt-6-luna
+ceiling support	ceiling support	None	gpt-6-luna
+ceiling under staircase	ceiling under staircase	None	gpt-6-luna
+ceiling under stairs	ceiling under stairs	RoomDecor	gpt-6-luna
+ceiling vent	ceiling vent	RoomDecor	gpt-6-luna
+ceiling wall	ceiling wall	None	gpt-6-luna
+ceiling window	ceiling window	None	gpt-6-luna
+ceiling/ wall west	ceiling/west wall	None	gpt-6-luna
+ceiling/ west wall	ceiling/west wall	None	gpt-6-luna
+ceiling/west wall	ceiling/west wall	None	gpt-6-luna
+ceilling	ceiling	None	gpt-6-luna
+ceilling lamp	ceiling lamp	FloorLamp	gpt-6-luna
+celing	ceiling	None	gpt-6-luna
+celing lamp	ceiling lamp	FloorLamp	gpt-6-luna
+celing lower	ceiling lower	RoomDecor	gpt-6-luna
+central heating furnace	central heating furnace	None	gpt-6-luna
+ceramics	ceramics	TableTopDecor	gpt-6-luna
+cerpet	carpet	RoomDecor	gpt-6-luna
+certain	curtain	Cloth	gpt-6-luna
+chain	chain	KeyChain	gpt-6-luna
+chair	chair	Chair	exact
+chair /otherroom	chair	Chair	exact
+chair /w clutter	chair /w clutter	Chair	gpt-6-luna
+chair stand	chair stand	Chair	gpt-6-luna
+chaise	chaise	Sofa	gpt-6-luna
+chaise longue	chaise longue	Sofa	gpt-6-luna
+chamber pot	chamber pot	Toilet	gpt-6-luna
+chandelier	chandelier	FloorLamp	gpt-6-luna
+changing table	changing table	Dresser	gpt-6-luna
+charger	charger	CellPhone	gpt-6-luna
+chasis	chassis	None	gpt-6-luna
+chassis	chassis	None	gpt-6-luna
+chess	chess	None	gpt-6-luna
+chest	chest	Dresser	gpt-6-luna
+chest bench	chest bench	Ottoman	gpt-6-luna
+chest drawer	chest drawer	Dresser	gpt-6-luna
+chest drawers	chest of drawers	Dresser	gpt-6-luna
+chest of drawer	chest of drawer	Dresser	gpt-6-luna
+chest of drawers	chest of drawers	Dresser	gpt-6-luna
+chest of drawres	chest of drawers	Dresser	gpt-6-luna
+chest of dreawers	chest of drawers	Dresser	gpt-6-luna
+chiar	chair	Chair	exact
+child car seat	child car seat	Chair	gpt-6-luna
+chimney	chimney	RoomDecor	gpt-6-luna
+christmas tree	christmas tree	HousePlant	gpt-6-luna
+cieling	ceiling	None	gpt-6-luna
+circular sofa	circular sofa	Sofa	gpt-6-luna
+clarinet	clarinet	None	gpt-6-luna
+cleaner	cleaner	VacuumCleaner	gpt-6-luna
+cleaner bottle	cleaner bottle	SprayBottle	gpt-6-luna
+cleaner brush	cleaner brush	DishSponge	gpt-6-luna
+cleaning clutter	cleaning clutter	SprayBottle	gpt-6-luna
+cleaning fluid	cleaning fluid	SprayBottle	gpt-6-luna
+cleaning liquid	cleaning liquid	SprayBottle	gpt-6-luna
+cleaning paper	cleaning paper	PaperTowelRoll	gpt-6-luna
+cleaning paste	cleaning paste	SoapBar	gpt-6-luna
+cleaning powders/ liquids	cleaning powders/ liquids	SoapBottle	gpt-6-luna
+cleaning sponge	cleaning sponge	DishSponge	gpt-6-luna
+cleaning spray	cleaning spray	SprayBottle	gpt-6-luna
+clock	clock	AlarmClock	gpt-6-luna
+closet	closet	Dresser	gpt-6-luna
+closet area for hanging clothes	closet area for hanging clothes	Dresser	gpt-6-luna
+closet door	closet door	None	gpt-6-luna
+closet floor	closet floor	None	gpt-6-luna
+closet mirror wall	closet mirror wall	Painting	gpt-6-luna
+closet rod	closet rod	ShelvingUnit	gpt-6-luna
+closet shelf	closet shelf	ShelvingUnit	gpt-6-luna
+closet shelving	closet shelving	ShelvingUnit	gpt-6-luna
+closet storage area	closet storage area	ShelvingUnit	gpt-6-luna
+clotes dryer	clothes dryer	ClothesDryer	exact
+cloth	cloth	Cloth	exact
+cloth dryer	cloth dryer	ClothesDryer	gpt-6-luna
+cloth hanger	cloth hanger	Cloth	gpt-6-luna
+cloth hangers	cloth hangers	Cloth	gpt-6-luna
+cloth holder	cloth holder	LaundryHamper	gpt-6-luna
+clothes	clothes	Cloth	gpt-6-luna
+clothes  rack	clothes rack	ShelvingUnit	gpt-6-luna
+clothes bag	clothes bag	LaundryHamper	gpt-6-luna
+clothes container	clothes container	LaundryHamper	gpt-6-luna
+clothes dryer	clothes dryer	ClothesDryer	exact
+clothes hamper	clothes hamper	LaundryHamper	gpt-6-luna
+clothes hanger	clothes hanger	Cloth	gpt-6-luna
+clothes hanger rod	clothes hanger rod	ShelvingUnit	gpt-6-luna
+clothes on shelf	clothes on shelf	Cloth	gpt-6-luna
+clothes rack	clothes rack	ShelvingUnit	gpt-6-luna
+clothing stand	clothing stand	ShelvingUnit	gpt-6-luna
+clutter	clutter	RoomDecor	gpt-6-luna
+coach	coach	Sofa	gpt-6-luna
+coaster	coaster	TableTopDecor	gpt-6-luna
+coat	coat	Cloth	gpt-6-luna
+coat hanger	coat hanger	Cloth	gpt-6-luna
+coat rack	coat rack	ShelvingUnit	gpt-6-luna
+cofee table	coffee machine	CoffeeMachine	exact
+coffe machine	coffee machine	CoffeeMachine	exact
+coffe table	coffee table	CoffeeTable	exact
+coffee machine	coffee machine	CoffeeMachine	exact
+coffee maker	coffee maker	CoffeeMachine	gpt-6-luna
+coffee mug	coffee mug	Mug	gpt-6-luna
+coffee table	coffee table	CoffeeTable	exact
+coffie machine	coffee machine	CoffeeMachine	exact
+coffiee machine	coffee machine	CoffeeMachine	exact
+coffiee table	coffee table	CoffeeTable	exact
+coffy table	coffee table	CoffeeTable	exact
+column	column	RoomDecor	gpt-6-luna
+compound wall	compound wall	None	gpt-6-luna
+compressor	compressor	None	gpt-6-luna
+computer	computer	Desktop	gpt-6-luna
+computer chair	computer chair	Chair	gpt-6-luna
+computer desk	computer desk	Desk	gpt-6-luna
+computer equipment	computer equipment	Desktop	gpt-6-luna
+computer mouse	computer mouse	RemoteControl	gpt-6-luna
+computer tower	computer tower	Desktop	gpt-6-luna
+condensation furnace	condensation furnace	None	gpt-6-luna
+condiment	condiment	SaltShaker	gpt-6-luna
+cone	cone	None	gpt-6-luna
+conference phone	conference phone	CellPhone	gpt-6-luna
+console	console	TVStand	gpt-6-luna
+console pad	console pad	RemoteControl	gpt-6-luna
+console pad charger	console pad charger	CellPhone	gpt-6-luna
+construction stuff	construction stuff	None	gpt-6-luna
+container	container	Box	gpt-6-luna
+containers	containers	Box	gpt-6-luna
+control	control	RemoteControl	gpt-6-luna
+control panel	control panel	RemoteControl	gpt-6-luna
+controller	controller	RemoteControl	gpt-6-luna
+coocker	cooker	Microwave	gpt-6-luna
+cooffe machine	coffee machine	CoffeeMachine	exact
+cook book	cook book	Book	gpt-6-luna
+cookbook	cook book	Book	gpt-6-luna
+cooker	cooker	Microwave	gpt-6-luna
+cooker hood	cooker hood	Microwave	gpt-6-luna
+cookies	cookies	Bread	gpt-6-luna
+copier	copier	Desktop	gpt-6-luna
+copier machine	copier machine	Desktop	gpt-6-luna
+cork board	cork board	RoomDecor	gpt-6-luna
+cornice	cornice	RoomDecor	gpt-6-luna
+cosmetic	cosmetic	SoapBar	gpt-6-luna
+cosmetics	cosmetics	SoapBottle	gpt-6-luna
+couch	couch	Sofa	gpt-6-luna
+counter	counter	CounterTop	gpt-6-luna
+counter desk	counter desk	CounterTop	gpt-6-luna
+counter door	counter door	CounterTop	gpt-6-luna
+countertop	countertop	CounterTop	exact
+countertop /otherroom	countertop /otherroom	CounterTop	gpt-6-luna
+countertop item	countertop item	TableTopDecor	gpt-6-luna
+courtain	curtain	Cloth	gpt-6-luna
+cover	cover	Cloth	gpt-6-luna
+cradle	cradle	Bed	gpt-6-luna
+crate	crate	Box	gpt-6-luna
+crayon	crayon	Pencil	gpt-6-luna
+crib	crib	Bed	gpt-6-luna
+cross	cross	RoomDecor	gpt-6-luna
+cross-trainer	cross-trainer	Dumbbell	gpt-6-luna
+crutches	crutches	None	gpt-6-luna
+cuddly toy	cuddly toy	TeddyBear	gpt-6-luna
+cup	cup	Cup	exact
+cupboard	cabinet	ShelvingUnit	gpt-6-luna
+cups	cups	Cup	gpt-6-luna
+curatin	curtain	Cloth	gpt-6-luna
+curb	curb	None	gpt-6-luna
+curtain	curtain	Cloth	gpt-6-luna
+curtain  rod	curtain rod	RoomDecor	gpt-6-luna
+curtain /otheroom	curtain	Cloth	gpt-6-luna
+curtain bar	curtain bar	RoomDecor	gpt-6-luna
+curtain box	curtain box	Box	gpt-6-luna
+curtain hanger	curtain hanger	RoomDecor	gpt-6-luna
+curtain rail	curtain rail	RoomDecor	gpt-6-luna
+curtain rod	curtain rod	RoomDecor	gpt-6-luna
+curtain rod cover	curtain rod cover	RoomDecor	gpt-6-luna
+curtain valence	curtain valence	RoomDecor	gpt-6-luna
+curtains	curtain	Cloth	gpt-6-luna
+cushiom	cushion	Pillow	gpt-6-luna
+cushion	cushion	Pillow	gpt-6-luna
+cutlery	cutlery	Fork	gpt-6-luna
+cutting board	cutting board	CounterTop	gpt-6-luna
+cutting boards	cutting board	CounterTop	gpt-6-luna
+cyp	cyp	Cup	gpt-6-luna
+dacorative plant	decorative plant	HousePlant	gpt-6-luna
+dartboard	dartboard	RoomDecor	gpt-6-luna
+deccoration	decoration	RoomDecor	gpt-6-luna
+deck chair	deck chair	Chair	gpt-6-luna
+decoartive plate	decorative plate	Plate	gpt-6-luna
+decoder	decoder	Box	gpt-6-luna
+decooration	decoration	RoomDecor	gpt-6-luna
+decor	decor	RoomDecor	gpt-6-luna
+decor plate	decorative plate	Plate	gpt-6-luna
+decoratinon	decoration	RoomDecor	gpt-6-luna
+decoratiom	decoration	RoomDecor	gpt-6-luna
+decoration	decoration	RoomDecor	gpt-6-luna
+decoration bowl	decorative bowl	Bowl	gpt-6-luna
+decoration plan	decorative plant	HousePlant	gpt-6-luna
+decoration plant	decorative plant	HousePlant	gpt-6-luna
+decoration window	decorative window	RoomDecor	gpt-6-luna
+decorations	decoration	RoomDecor	gpt-6-luna
+decorative bottle	decorative bottle	Bottle	gpt-6-luna
+decorative bowl	decorative bowl	Bowl	gpt-6-luna
+decorative ceramic	decorative ceramic	TableTopDecor	gpt-6-luna
+decorative cloth	decorative cloth	Cloth	gpt-6-luna
+decorative dinnerware	decorative dinnerware	Plate	gpt-6-luna
+decorative frame	decorative frame	Painting	gpt-6-luna
+decorative lamp	decorative lamp	DeskLamp	gpt-6-luna
+decorative lantern	decorative lantern	RoomDecor	gpt-6-luna
+decorative mask	decorative mask	RoomDecor	gpt-6-luna
+decorative pl;ant	decorative plant	HousePlant	gpt-6-luna
+decorative plant	decorative plant	HousePlant	gpt-6-luna
+decorative plants	decorative plant	HousePlant	gpt-6-luna
+decorative plate	decorative plate	Plate	gpt-6-luna
+decorative quilt	decorative quilt	Cloth	gpt-6-luna
+decorative tray	decorative tray	TableTopDecor	gpt-6-luna
+decorative vase	decorative vase	Vase	gpt-6-luna
+decorative vessel	decorative vessel	Vase	gpt-6-luna
+decorative window	decorative window	RoomDecor	gpt-6-luna
+decoratrion	decoration	RoomDecor	gpt-6-luna
+decoratrive plant	decorative plant	HousePlant	gpt-6-luna
+decorayion	decoration	RoomDecor	gpt-6-luna
+decotarion	decoration	RoomDecor	gpt-6-luna
+decration	decoration	RoomDecor	gpt-6-luna
+dehumidifier	dehumidifier	VacuumCleaner	gpt-6-luna
+den	den	None	gpt-6-luna
+desk	desk	Desk	exact
+desk cabinet	desk cabinet	Dresser	gpt-6-luna
+desk chair	desk chair	Chair	gpt-6-luna
+desk clutter	desk clutter	TableTopDecor	gpt-6-luna
+desk door	desk door	Desk	gpt-6-luna
+desk lamp	desk lamp	DeskLamp	exact
+desk organizer	desk organizer	Box	gpt-6-luna
+detergent	detergent	SoapBottle	gpt-6-luna
+detergent bottle	detergent bottle	SoapBottle	gpt-6-luna
+detergent bottles	detergent bottle	SoapBottle	gpt-6-luna
+detergents	detergent	SoapBottle	gpt-6-luna
+device	device	None	gpt-6-luna
+device/ probably paper shredder	device	None	gpt-6-luna
+dining chair	dining chair	Chair	gpt-6-luna
+dining table	dining table	DiningTable	exact
+dinner chair	dinner chair	Chair	gpt-6-luna
+dinner table	dinner table	DiningTable	gpt-6-luna
+dinnerware	dinnerware	Plate	gpt-6-luna
+dinnerware decoration	decorative dinnerware	Plate	gpt-6-luna
+diplom	diploma	RoomDecor	gpt-6-luna
+diploma	diploma	RoomDecor	gpt-6-luna
+dirt ground	dirt ground	None	gpt-6-luna
+dish	dish	Plate	gpt-6-luna
+dish cabinet	dish cabinet	ShelvingUnit	gpt-6-luna
+dish dryer	dish dryer	ShelvingUnit	gpt-6-luna
+dish rack	dish rack	ShelvingUnit	gpt-6-luna
+dish washer	dishwasher	WashingMachine	gpt-6-luna
+dish with food	dish	Plate	gpt-6-luna
+dishawasher	dishwasher	WashingMachine	gpt-6-luna
+dishes	dishes	Plate	gpt-6-luna
+dishes dryer	dish dryer	ShelvingUnit	gpt-6-luna
+dishrag	dishrag	Cloth	gpt-6-luna
+dishwasher	dishwasher	WashingMachine	gpt-6-luna
+dishwasher machine	dishwasher	WashingMachine	gpt-6-luna
+disk	dish	Plate	gpt-6-luna
+dispenser	dispenser	SoapBottle	gpt-6-luna
+display	display	Television	gpt-6-luna
+display cabinet	display cabinet	ShelvingUnit	gpt-6-luna
+display case	display case	ShelvingUnit	gpt-6-luna
+display of pictures	display of pictures	Painting	gpt-6-luna
+display table	display table	SideTable	gpt-6-luna
+document	document	Book	gpt-6-luna
+document holder	document holder	Box	gpt-6-luna
+documents	document	Book	gpt-6-luna
+dog bed	dog bed	DogBed	exact
+dog leash	dog leash	None	gpt-6-luna
+dog toy	dog toy	TeddyBear	gpt-6-luna
+doile	doily	Cloth	gpt-6-luna
+doily	doily	Cloth	gpt-6-luna
+doll	doll	TeddyBear	gpt-6-luna
+dool	doll	TeddyBear	gpt-6-luna
+door	door	None	gpt-6-luna
+door  frame	door frame	None	gpt-6-luna
+door  hinge	door hinge	None	gpt-6-luna
+door /otherroom	door /otherroom	None	gpt-6-luna
+door cabinet	door cabinet	ShelvingUnit	gpt-6-luna
+door drame	door frame	None	gpt-6-luna
+door f	door frame	None	gpt-6-luna
+door fame	door frame	None	gpt-6-luna
+door fframe	door frame	None	gpt-6-luna
+door frame	door frame	None	gpt-6-luna
+door framr	door frame	None	gpt-6-luna
+door handle	door handle	None	gpt-6-luna
+door hanger	door handle	None	gpt-6-luna
+door hine	door hinge	None	gpt-6-luna
+door hinge	door hinge	None	gpt-6-luna
+door kinge	door hinge	None	gpt-6-luna
+door knob	door knob	None	gpt-6-luna
+door mat	doormat	Cloth	gpt-6-luna
+door rame	door frame	None	gpt-6-luna
+door screen	door screen	RoomDecor	gpt-6-luna
+door slide	sliding door	None	gpt-6-luna
+door stoper	door stopper	RoomDecor	gpt-6-luna
+door stopper	door stopper	RoomDecor	gpt-6-luna
+door stoppper	door stopper	RoomDecor	gpt-6-luna
+door window	door window	None	gpt-6-luna
+door/window	door/window	None	gpt-6-luna
+door/window frame	door/window frame	RoomDecor	gpt-6-luna
+doorbell	doorbell	None	gpt-6-luna
+doorf rame	door frame	None	gpt-6-luna
+doorframe	door frame	None	gpt-6-luna
+doormat	doormat	Cloth	gpt-6-luna
+doorpost	doorpost	None	gpt-6-luna
+doors	door	None	gpt-6-luna
+doorstep	doorstep	None	gpt-6-luna
+doorway	doorway	None	gpt-6-luna
+dorr	door	None	gpt-6-luna
+double armchair	double armchair	ArmChair	gpt-6-luna
+drain	drain	Sink	gpt-6-luna
+drainage	drainage	Sink	gpt-6-luna
+drainpipe	drainpipe	Faucet	gpt-6-luna
+draw	draw	Dresser	gpt-6-luna
+drawer	drawer	Dresser	gpt-6-luna
+drawer cabinet	drawer cabinet	Dresser	gpt-6-luna
+drawer cart	drawer cart	Cart	gpt-6-luna
+drawer desk	drawer desk	Desk	gpt-6-luna
+drawer sink table	drawer sink table	Sink	gpt-6-luna
+drawers	drawers	Dresser	gpt-6-luna
+drawers for clothes	drawers for clothes	Dresser	gpt-6-luna
+drawing	drawing	Painting	gpt-6-luna
+dreser	dresser	Dresser	exact
+dress	dress	Cloth	gpt-6-luna
+dresser	dresser	Dresser	exact
+dressing table	dressing table	Dresser	gpt-6-luna
+dried flowers	dried flowers	HousePlant	gpt-6-luna
+drill	drill	None	gpt-6-luna
+drinking fountain	drinking fountain	Faucet	gpt-6-luna
+drum	drum	RoomDecor	gpt-6-luna
+drums	drum	RoomDecor	gpt-6-luna
+dryer	clothes dryer	ClothesDryer	exact
+drywall board	drywall board	RoomDecor	gpt-6-luna
+drywall boards	drywall board	RoomDecor	gpt-6-luna
+duct	duct	None	gpt-6-luna
+dumb bell	dumbbell	Dumbbell	exact
+dumb-bells	dumbbell	Dumbbell	exact
+dumbbel	dumbbell	Dumbbell	exact
+dumbbell	dumbbell	Dumbbell	exact
+dumbbell handles	dumbbell	Dumbbell	exact
+dumbbells	dumbbell	Dumbbell	exact
+dust bin	dustbin	GarbageCan	gpt-6-luna
+dustbin	dustbin	GarbageCan	gpt-6-luna
+dustpan	dustpan	VacuumCleaner	gpt-6-luna
+duvet	duvet	Cloth	gpt-6-luna
+dvd	dvd	CD	gpt-6-luna
+dvd movies	dvd	CD	gpt-6-luna
+dvd player	dvd player	Television	gpt-6-luna
+dvds	dvd	CD	gpt-6-luna
+easel	easel	RoomDecor	gpt-6-luna
+easels	easel	RoomDecor	gpt-6-luna
+easy chair	easy chair	ArmChair	gpt-6-luna
+electric box	electric box	Box	gpt-6-luna
+electric cable	electric cable	None	gpt-6-luna
+electric cord	electric cord	None	gpt-6-luna
+electric device	electric device	None	gpt-6-luna
+electric drum	electric drum	RoomDecor	gpt-6-luna
+electric drums	electric drum	RoomDecor	gpt-6-luna
+electric freshener	electric freshener	RoomDecor	gpt-6-luna
+electric guitar	electric guitar	RoomDecor	gpt-6-luna
+electric guitar pack	electric guitar	RoomDecor	gpt-6-luna
+electric heater	electric heater	None	gpt-6-luna
+electric hub	electric hub	Microwave	gpt-6-luna
+electric installation	electric installation	RoomDecor	gpt-6-luna
+electric kettle	electric kettle	Kettle	gpt-6-luna
+electric outlet	electric outlet	None	gpt-6-luna
+electric percussion	electric percussion	None	gpt-6-luna
+electric plug	electric plug	None	gpt-6-luna
+electric toothbrush	electric toothbrush	None	gpt-6-luna
+electric wire	electric wire	None	gpt-6-luna
+electric wire casing	electric wire casing	None	gpt-6-luna
+electrical box	electrical box	Box	gpt-6-luna
+electrical controller	electrical controller	RemoteControl	gpt-6-luna
+electrical device	electrical device	Desktop	gpt-6-luna
+electrical installation	electrical installation	None	gpt-6-luna
+electrical switchboard	electrical switchboard	Box	gpt-6-luna
+electricity box	electricity box	Box	gpt-6-luna
+electronics	electronics	Desktop	gpt-6-luna
+elephant sculpture	elephant sculpture	Statue	gpt-6-luna
+elevator	elevator	None	gpt-6-luna
+elevator door	elevator door	None	gpt-6-luna
+emergency sign	emergency sign	RoomDecor	gpt-6-luna
+end table	end table	SideTable	gpt-6-luna
+entertainment set	entertainment set	RoomDecor	gpt-6-luna
+entrance arch	entrance arch	RoomDecor	gpt-6-luna
+entry phone	entry phone	CellPhone	gpt-6-luna
+excercise mat	exercise mat	Cloth	gpt-6-luna
+excersie ball	exercise ball	BasketBall	gpt-6-luna
+excersie equipment	exercise equipment	Dumbbell	gpt-6-luna
+exercise ball	exercise ball	BasketBall	gpt-6-luna
+exercise bike	exercise bike	Dumbbell	gpt-6-luna
+exercise equipment	exercise equipment	Dumbbell	gpt-6-luna
+exercise ladder	exercise ladder	Dumbbell	gpt-6-luna
+exercise machine	exercise machine	Dumbbell	gpt-6-luna
+exercise mat	exercise mat	Cloth	gpt-6-luna
+exercise mat roll	exercise mat roll	Cloth	gpt-6-luna
+exercising blocks	exercising blocks	Dumbbell	gpt-6-luna
+exhaust pipe	exhaust pipe	None	gpt-6-luna
+exhibition panel	exhibition panel	Painting	gpt-6-luna
+exhibition picture	exhibition picture	Painting	gpt-6-luna
+exhibition table	exhibition table	DiningTable	gpt-6-luna
+exhibition window	exhibition window	RoomDecor	gpt-6-luna
+exhibition window frame	exhibition window frame	RoomDecor	gpt-6-luna
+exit sign	exit sign	RoomDecor	gpt-6-luna
+extension cord	extension cord	None	gpt-6-luna
+extension lead	extension lead	None	gpt-6-luna
+extinguisher	fire extinguisher	SprayBottle	gpt-6-luna
+extractor	extractor	Microwave	gpt-6-luna
+extractor hood	extractor hood	Microwave	gpt-6-luna
+eyeglasses	eyeglasses	None	gpt-6-luna
+fan	fan	RoomDecor	gpt-6-luna
+fan air vent	fan air vent	RoomDecor	gpt-6-luna
+fan coil	fan coil	None	gpt-6-luna
+fan-coil	fan coil	None	gpt-6-luna
+fans	fan	RoomDecor	gpt-6-luna
+faucet	faucet	Faucet	exact
+fence	fence	None	gpt-6-luna
+fframe	frame	Painting	gpt-6-luna
+figure	figure	Statue	gpt-6-luna
+figurine	figurine	Statue	gpt-6-luna
+file	file	Book	gpt-6-luna
+file binder	file binder	Book	gpt-6-luna
+file cabinet	file cabinet	Dresser	gpt-6-luna
+files	file	Book	gpt-6-luna
+fire alarm	fire alarm	AlarmClock	gpt-6-luna
+fire detector	fire detector	AlarmClock	gpt-6-luna
+fire etenguisher	fire extinguisher	SprayBottle	gpt-6-luna
+fire extinguisher	fire extinguisher	SprayBottle	gpt-6-luna
+fire pit	fire pit	RoomDecor	gpt-6-luna
+fire screen	fire screen	RoomDecor	gpt-6-luna
+fire sprinkler	fire sprinkler	None	gpt-6-luna
+firebox	firebox	RoomDecor	gpt-6-luna
+fireplace	fireplace	RoomDecor	gpt-6-luna
+fireplace brush	fireplace brush	None	gpt-6-luna
+fireplace floor	fireplace floor	RoomDecor	gpt-6-luna
+fireplace mirror	fireplace mirror	Painting	gpt-6-luna
+fireplace sconce	fireplace sconce	RoomDecor	gpt-6-luna
+fireplace shelf	fireplace shelf	ShelvingUnit	gpt-6-luna
+fireplace tool set	fireplace tool set	RoomDecor	gpt-6-luna
+fireplace utensil	fireplace utensil	RoomDecor	gpt-6-luna
+fireplace wall	fireplace wall	RoomDecor	gpt-6-luna
+firewood	firewood	None	gpt-6-luna
+firewood bag	firewood bag	GarbageBag	gpt-6-luna
+firewood chest	firewood chest	Box	gpt-6-luna
+firewood holder	firewood holder	ShelvingUnit	gpt-6-luna
+fish tank	fish tank	RoomDecor	gpt-6-luna
+fishing pole	fishing pole	BaseballBat	gpt-6-luna
+fishing rod	fishing rod	TennisRacket	gpt-6-luna
+fitness ball	fitness ball	BasketBall	gpt-6-luna
+flag	flag	RoomDecor	gpt-6-luna
+flashlight	flashlight	DeskLamp	gpt-6-luna
+flatware	flatware	Fork	gpt-6-luna
+floer	floor	None	gpt-6-luna
+floor	floor	None	gpt-6-luna
+floor  lamp	floor lamp	FloorLamp	exact
+floor  mat	floor mat	Cloth	gpt-6-luna
+floor  vent	floor vent	None	gpt-6-luna
+floor /otherroom	floor /otherroom	RoomDecor	gpt-6-luna
+floor /outside	floor /outside	None	gpt-6-luna
+floor frame	floor frame	RoomDecor	gpt-6-luna
+floor lamp	floor lamp	FloorLamp	exact
+floor mat	floor mat	Cloth	gpt-6-luna
+floor stand	floor stand	FloorLamp	gpt-6-luna
+floor vent	floor vent	None	gpt-6-luna
+floormat	floor mat	Cloth	gpt-6-luna
+florr	floor	None	gpt-6-luna
+flower	flower	HousePlant	gpt-6-luna
+flower  vase	flower vase	Vase	gpt-6-luna
+flower pot	flowerpot	HousePlant	gpt-6-luna
+flower stand	flower stand	SideTable	gpt-6-luna
+flower vase	flower vase	Vase	gpt-6-luna
+flowerbed	flowerbed	HousePlant	gpt-6-luna
+flowerpot	flowerpot	HousePlant	gpt-6-luna
+flowers	flowers	HousePlant	gpt-6-luna
+flowers in vase	flower vase	Vase	gpt-6-luna
+fluorescent light	fluorescent light	FloorLamp	gpt-6-luna
+flush	flush	Toilet	gpt-6-luna
+flush button	flush button	Toilet	gpt-6-luna
+flush buttons	flush button	Toilet	gpt-6-luna
+flush push	flush push	Toilet	gpt-6-luna
+foam	foam	DishSponge	gpt-6-luna
+folded chair	folded chair	Chair	gpt-6-luna
+folded chairs	folded chair	Chair	gpt-6-luna
+folded table	folded table	DiningTable	gpt-6-luna
+folder	folder	Box	gpt-6-luna
+folders	folder	Box	gpt-6-luna
+folding chair	folding chair	Chair	gpt-6-luna
+folding stand	folding stand	Stool	gpt-6-luna
+food	food	None	gpt-6-luna
+food processor	food processor	CoffeeMachine	gpt-6-luna
+food stand	food stand	DiningTable	gpt-6-luna
+food tray	food tray	Plate	gpt-6-luna
+foor frame	floor frame	RoomDecor	gpt-6-luna
+foor lamp	floor lamp	FloorLamp	exact
+foosball game table	foosball game table	DiningTable	gpt-6-luna
+foosball table	foosball table	DiningTable	gpt-6-luna
+foot rest	footrest	Ottoman	gpt-6-luna
+foot spa	foot spa	Bowl	gpt-6-luna
+foot stand	foot stand	Ottoman	gpt-6-luna
+football	football	BasketBall	gpt-6-luna
+footrest	footrest	Ottoman	gpt-6-luna
+footstool	footstool	Ottoman	gpt-6-luna
+fork	fork	Fork	exact
+frame	frame	Painting	gpt-6-luna
+frame door	frame	Painting	gpt-6-luna
+frame part	frame	Painting	gpt-6-luna
+framed document	document	Book	gpt-6-luna
+framed mirror	mirror	RoomDecor	gpt-6-luna
+framed photo	photo	Painting	gpt-6-luna
+framed photos	photos	Painting	gpt-6-luna
+framed picture	picture	Painting	gpt-6-luna
+framed pictures	pictures	Painting	gpt-6-luna
+framed text	framed text	Painting	gpt-6-luna
+freezer	freezer	Fridge	gpt-6-luna
+fridge	refrigerator	Fridge	gpt-6-luna
+fruit	fruit	Apple	gpt-6-luna
+fruit bowl	fruit bowl	Bowl	gpt-6-luna
+fruits	fruit	Apple	gpt-6-luna
+frying pan	frying pan	Pan	gpt-6-luna
+fume cupboard	fume cupboard	CounterTop	gpt-6-luna
+fur	fur	Cloth	gpt-6-luna
+fur carpet	fur carpet	RoomDecor	gpt-6-luna
+furnace	furnace	None	gpt-6-luna
+furniture	furniture	None	gpt-6-luna
+furniture parts	furniture	None	gpt-6-luna
+fuse box	fuse box	Box	gpt-6-luna
+fuse panel	fuse panel	None	gpt-6-luna
+game	game	None	gpt-6-luna
+game board	game board	TableTopDecor	gpt-6-luna
+game console	game console	Television	gpt-6-luna
+gap	gap	None	gpt-6-luna
+garage door	garage door	None	gpt-6-luna
+garage door frame	garage door frame	RoomDecor	gpt-6-luna
+garage door motor	garage door motor	None	gpt-6-luna
+garage door opener	garage door opener	RemoteControl	gpt-6-luna
+garage door opener bar	garage door opener bar	BaseballBat	gpt-6-luna
+garage door opener motor	garage door opener motor	Box	gpt-6-luna
+garage door opener railing	garage door opener railing	None	gpt-6-luna
+garage door railing	garage door railing	RoomDecor	gpt-6-luna
+garage light	garage light	FloorLamp	gpt-6-luna
+garden bench	garden bench	Chair	gpt-6-luna
+garden chair	garden chair	Chair	gpt-6-luna
+garden deck	garden deck	None	gpt-6-luna
+garden hose	hose	Faucet	gpt-6-luna
+garden swing	swing	Chair	gpt-6-luna
+gas box	gas box	Box	gpt-6-luna
+gas container	gas container	Bottle	gpt-6-luna
+gas furnace	gas furnace	ClothesDryer	gpt-6-luna
+gas meter	gas meter	None	gpt-6-luna
+gate	gate	None	gpt-6-luna
+gauge	gauge	RoomDecor	gpt-6-luna
+gift	gift	Box	gpt-6-luna
+glass	glass	Cup	gpt-6-luna
+glass bottle	bottle	Bottle	exact
+glass container	glass container	Bottle	gpt-6-luna
+glass door	glass door	None	gpt-6-luna
+glass pane	glass pane	None	gpt-6-luna
+glasses	glasses	Cup	gpt-6-luna
+globe	globe	TableTopDecor	gpt-6-luna
+globe stand	globe stand	RoomDecor	gpt-6-luna
+glove	gloves	Cloth	gpt-6-luna
+gloves	gloves	Cloth	gpt-6-luna
+glue	glue	Bottle	gpt-6-luna
+goal	goalpost	None	gpt-6-luna
+goalpost	goalpost	None	gpt-6-luna
+golf sticks	golf sticks	BaseballBat	gpt-6-luna
+grab bar	grab bar	None	gpt-6-luna
+gramophone	gramophone	RoomDecor	gpt-6-luna
+grandfather clock	grandfather clock	AlarmClock	gpt-6-luna
+grass	grass	HousePlant	gpt-6-luna
+grate	grate	RoomDecor	gpt-6-luna
+gravel	gravel	None	gpt-6-luna
+grill	grill	Toaster	gpt-6-luna
+groceries	groceries	None	gpt-6-luna
+guitar	guitar	RoomDecor	gpt-6-luna
+guitar amp	amplifier	None	gpt-6-luna
+guitar amplifier	amplifier	None	gpt-6-luna
+guitar box	amplifier	None	gpt-6-luna
+guitar case	guitar case	Box	gpt-6-luna
+guitar case cover	guitar case cover	Cloth	gpt-6-luna
+guitar case suit	guitar case cover	Cloth	gpt-6-luna
+guitar cases	guitar cases	Box	gpt-6-luna
+guitar frame	guitar frame	RoomDecor	gpt-6-luna
+guitar pedals	guitar pedals	Box	gpt-6-luna
+guitar stand	guitar stand	ShelvingUnit	gpt-6-luna
+guitar straps	guitar straps	Cloth	gpt-6-luna
+gun	gun	None	gpt-6-luna
+gutter	gutter	Sink	gpt-6-luna
+gym equipment	gym equipment	Dumbbell	gpt-6-luna
+gym mat	gym mat	Cloth	gpt-6-luna
+gym rope	gym rope	None	gpt-6-luna
+gym stepper	gym stepper	Dumbbell	gpt-6-luna
+gym-equipment	gym equipment	Dumbbell	gpt-6-luna
+hair brush	hair brush	None	gpt-6-luna
+hair dryer	hair dryer	None	gpt-6-luna
+hairbrush	hair brush	None	gpt-6-luna
+hairdryer	hair dryer	None	gpt-6-luna
+hammer	hammer	BaseballBat	gpt-6-luna
+hammock	hammock	Bed	gpt-6-luna
+hand cart	handcart	Cart	gpt-6-luna
+hand cloth	hand cloth	Cloth	gpt-6-luna
+hand drier	hand dryer	ClothesDryer	gpt-6-luna
+hand dryer	hand dryer	ClothesDryer	gpt-6-luna
+hand soap	hand soap	SoapBottle	gpt-6-luna
+hand towel	hand towel	Cloth	gpt-6-luna
+handbag	handbag	GarbageBag	gpt-6-luna
+handcart	handcart	Cart	gpt-6-luna
+handhold	handrail	None	gpt-6-luna
+handkerchiefs	handkerchiefs	Cloth	gpt-6-luna
+handle	handle	None	gpt-6-luna
+handrail	handrail	None	gpt-6-luna
+handshower	showerhead	Faucet	gpt-6-luna
+hanger	hanger	None	gpt-6-luna
+hangers	hanger	None	gpt-6-luna
+hanging clothes	hanging clothes	Cloth	gpt-6-luna
+hat	hat	Cloth	gpt-6-luna
+hatch	hatch	None	gpt-6-luna
+hats	hats	Cloth	gpt-6-luna
+headboard	headboard	Bed	gpt-6-luna
+headphones	headphones	None	gpt-6-luna
+headset	headset	CellPhone	gpt-6-luna
+hearth	hearth	RoomDecor	gpt-6-luna
+heat vent	vent	RoomDecor	gpt-6-luna
+heater	heater	Toaster	gpt-6-luna
+heater  piping	heater piping	None	gpt-6-luna
+heater piping	heater piping	None	gpt-6-luna
+heating furnace part	furnace	None	gpt-6-luna
+heating vent	vent	RoomDecor	gpt-6-luna
+herb basket	basket	LaundryHamper	gpt-6-luna
+hi hat	hi-hat	None	gpt-6-luna
+hi hat stand	hi-hat stand	None	gpt-6-luna
+hi-hat	hi-hat	None	gpt-6-luna
+hi-hat stand	hi-hat stand	None	gpt-6-luna
+high chair	highchair	Chair	gpt-6-luna
+high shelf	high shelf	ShelvingUnit	gpt-6-luna
+highchair	highchair	Chair	gpt-6-luna
+highchairs	highchair	Chair	gpt-6-luna
+holder	holder	Bowl	gpt-6-luna
+hole puncher	hole puncher	None	gpt-6-luna
+holy cross	holy cross	RoomDecor	gpt-6-luna
+hood	range hood	Microwave	gpt-6-luna
+hook	hook	RoomDecor	gpt-6-luna
+hose	hose	Faucet	gpt-6-luna
+hot drinks machine	beverage dispenser	CoffeeMachine	gpt-6-luna
+hot water/cold water knob	hot water/cold water knob	Faucet	gpt-6-luna
+hourglass	hourglass	TableTopDecor	gpt-6-luna
+hoverboard	hoverboard	None	gpt-6-luna
+hunting trophy	hunting trophy	RoomDecor	gpt-6-luna
+hutch	hutch	ShelvingUnit	gpt-6-luna
+ice maker	ice maker	Fridge	gpt-6-luna
+icebox	icebox	Fridge	gpt-6-luna
+identifier	identifier	None	gpt-6-luna
+image	picture	Painting	gpt-6-luna
+indow curtain	window curtain	Cloth	gpt-6-luna
+induction hob	stovetop	CounterTop	gpt-6-luna
+information	information	Book	gpt-6-luna
+insect door	door screen	RoomDecor	gpt-6-luna
+installation	installation	RoomDecor	gpt-6-luna
+instrument	instrument	RoomDecor	gpt-6-luna
+iron	iron	ClothesDryer	gpt-6-luna
+iron board	iron board	Desk	gpt-6-luna
+ironing board	ironing board	Desk	gpt-6-luna
+island	island	CounterTop	gpt-6-luna
+jacket	jacket	Cloth	gpt-6-luna
+jacuzzi	jacuzzi	Sink	gpt-6-luna
+jar	jar	Bottle	gpt-6-luna
+jars	jars	Bottle	gpt-6-luna
+jewellery	jewelry	Watch	gpt-6-luna
+jewellery ehibition	jewelry	Watch	gpt-6-luna
+jewellery exhibition	jewelry	Watch	gpt-6-luna
+jewellery exposition	jewelry	Watch	gpt-6-luna
+jewelry	jewelry	Watch	gpt-6-luna
+jewelry box	jewelry box	Box	gpt-6-luna
+jewlery box	jewelry box	Box	gpt-6-luna
+joga mat	yoga mat	Cloth	gpt-6-luna
+jug	jug	Bottle	gpt-6-luna
+junk	junk	None	gpt-6-luna
+keg	keg	Bottle	gpt-6-luna
+kegerator	keg	Bottle	gpt-6-luna
+kettle	kettle	Kettle	exact
+keyboard	keyboard	Desktop	gpt-6-luna
+keyboard box	keyboard box	Box	gpt-6-luna
+keyboard case suit	keyboard cover	Cloth	gpt-6-luna
+keyboard cover	keyboard cover	Cloth	gpt-6-luna
+keyboard piano	keyboard piano	None	gpt-6-luna
+keyboard stand	keyboard stand	Desk	gpt-6-luna
+keys	keys	KeyChain	gpt-6-luna
+kitchen appliance	kitchen appliance	Microwave	gpt-6-luna
+kitchen board	cutting board	CounterTop	gpt-6-luna
+kitchen cabinet	kitchen cabinet	ShelvingUnit	gpt-6-luna
+kitchen cabinet door	kitchen cabinet door	ShelvingUnit	gpt-6-luna
+kitchen cabinet drawer	kitchen cabinet drawer	ShelvingUnit	gpt-6-luna
+kitchen cabinet lower	kitchen cabinet lower	ShelvingUnit	gpt-6-luna
+kitchen ceiling	kitchen ceiling	RoomDecor	gpt-6-luna
+kitchen chair	kitchen chair	Chair	gpt-6-luna
+kitchen coocking cabinet	kitchen cabinet	ShelvingUnit	gpt-6-luna
+kitchen counter	kitchen counter	CounterTop	gpt-6-luna
+kitchen counter item	kitchen counter item	TableTopDecor	gpt-6-luna
+kitchen counter support	kitchen counter support	CounterTop	gpt-6-luna
+kitchen countertop	kitchen counter	CounterTop	gpt-6-luna
+kitchen countertop item	kitchen countertop item	TableTopDecor	gpt-6-luna
+kitchen countertop items	kitchen countertop items	TableTopDecor	gpt-6-luna
+kitchen coutertop item	kitchen counter item	TableTopDecor	gpt-6-luna
+kitchen decoration	kitchen decoration	RoomDecor	gpt-6-luna
+kitchen extractor	kitchen extractor	Microwave	gpt-6-luna
+kitchen gloves	kitchen gloves	Cloth	gpt-6-luna
+kitchen glowes	kitchen gloves	Cloth	gpt-6-luna
+kitchen handle	kitchen handle	Faucet	gpt-6-luna
+kitchen hood	range hood	Microwave	gpt-6-luna
+kitchen island	kitchen island	CounterTop	gpt-6-luna
+kitchen knife set	kitchen knife set	Knife	gpt-6-luna
+kitchen lower cabinet	kitchen lower cabinet	ShelvingUnit	gpt-6-luna
+kitchen lower shelf	kitchen lower shelf	ShelvingUnit	gpt-6-luna
+kitchen seating	kitchen seating	Chair	gpt-6-luna
+kitchen shelf	kitchen shelf	ShelvingUnit	gpt-6-luna
+kitchen sink	kitchen sink	Sink	gpt-6-luna
+kitchen sink cabinet	kitchen sink cabinet	Sink	gpt-6-luna
+kitchen sitting	kitchen seating	Chair	gpt-6-luna
+kitchen stuff	clutter	RoomDecor	gpt-6-luna
+kitchen table	kitchen table	DiningTable	gpt-6-luna
+kitchen tools	kitchen utensils	Spoon	gpt-6-luna
+kitchen top	kitchen top	CounterTop	gpt-6-luna
+kitchen towel	kitchen towel	Cloth	gpt-6-luna
+kitchen untensils	kitchen utensils	Spoon	gpt-6-luna
+kitchen upper cabinet	kitchen cabinet	ShelvingUnit	gpt-6-luna
+kitchen utensil	kitchen utensil	Spatula	gpt-6-luna
+kitchen utensils	kitchen utensils	Spoon	gpt-6-luna
+kitchen wall	kitchen wall	RoomDecor	gpt-6-luna
+kitchen walll	kitchen wall	RoomDecor	gpt-6-luna
+kitchenware	kitchenware	Bowl	gpt-6-luna
+kitchhen cabinet door	kitchen cabinet door	ShelvingUnit	gpt-6-luna
+kitcyhen cabinet	kitchen cabinet	ShelvingUnit	gpt-6-luna
+knife	knife	Knife	exact
+knife holder	knife holder	Knife	gpt-6-luna
+knife set	knife set	Knife	gpt-6-luna
+knife stand	knife stand	Knife	gpt-6-luna
+knob	knob	None	gpt-6-luna
+knofe set	knife set	Knife	gpt-6-luna
+l-shaped sofa	l-shaped sofa	Sofa	gpt-6-luna
+lace doily	lace doily	Cloth	gpt-6-luna
+lacy doily	lace doily	Cloth	gpt-6-luna
+ladder	ladder	Stool	gpt-6-luna
+lamp	lamp	FloorLamp	gpt-6-luna
+lamp ceiling	ceiling lamp	FloorLamp	gpt-6-luna
+lamp desk	desk lamp	DeskLamp	exact
+lamp shade	lamp shade	DeskLamp	gpt-6-luna
+lamp stand	lamp stand	FloorLamp	gpt-6-luna
+lamp table	lamp table	SideTable	gpt-6-luna
+lamps	lamp	FloorLamp	gpt-6-luna
+lampshade	lampshade	DeskLamp	gpt-6-luna
+landing	landing	None	gpt-6-luna
+lantern	lantern	Candle	gpt-6-luna
+laptop	laptop	Laptop	exact
+laundry	laundry	LaundryHamper	gpt-6-luna
+laundry bag	laundry bag	LaundryHamper	gpt-6-luna
+laundry basket	laundry basket	LaundryHamper	gpt-6-luna
+laundry machine	laundry machine	WashingMachine	gpt-6-luna
+launger	lounger	ArmChair	gpt-6-luna
+lawn	lawn	HousePlant	gpt-6-luna
+lawn mower	lawn mower	None	gpt-6-luna
+lawnmower	lawn mower	None	gpt-6-luna
+leaflet	leaflets	Newspaper	gpt-6-luna
+leaflets	leaflets	Newspaper	gpt-6-luna
+led  tv	led tv	Television	gpt-6-luna
+led tv	led tv	Television	gpt-6-luna
+ledge	ledge	ShelvingUnit	gpt-6-luna
+ledtv	led tv	Television	gpt-6-luna
+leg rest	leg rest	Ottoman	gpt-6-luna
+letter	document	Book	gpt-6-luna
+level	level	None	gpt-6-luna
+lid	lid	Pot	gpt-6-luna
+lids	lid	Pot	gpt-6-luna
+light	light	FloorLamp	gpt-6-luna
+light fixture	light fixture	FloorLamp	gpt-6-luna
+light switch	light switch	RoomDecor	gpt-6-luna
+lighter	lighter	Candle	gpt-6-luna
+lighting fixture	lighting fixture	FloorLamp	gpt-6-luna
+lighting grid	lighting fixture	FloorLamp	gpt-6-luna
+lights	light	FloorLamp	gpt-6-luna
+liquid	liquid	None	gpt-6-luna
+liquid cleaner	liquid cleaner	SprayBottle	gpt-6-luna
+liquid container	liquid container	Bottle	gpt-6-luna
+liquid soap	liquid soap	SoapBottle	gpt-6-luna
+lmap	lamp	FloorLamp	gpt-6-luna
+locker	locker	Dresser	gpt-6-luna
+loft hatch	hatch	None	gpt-6-luna
+logs	firewood	None	gpt-6-luna
+lounge chair	lounge chair	ArmChair	gpt-6-luna
+lounger	lounger	ArmChair	gpt-6-luna
+lower cabinet	lower cabinet	ShelvingUnit	gpt-6-luna
+luggage	luggage	Box	gpt-6-luna
+lundry basket	laundry basket	LaundryHamper	gpt-6-luna
+machine	machine	CoffeeMachine	gpt-6-luna
+magazine	magazine	Newspaper	gpt-6-luna
+magazine rack	magazine rack	ShelvingUnit	gpt-6-luna
+magazines	magazines	Newspaper	gpt-6-luna
+magazines, albums	magazines	Newspaper	gpt-6-luna
+magazines, albums, bookshelf	magazines	Newspaper	gpt-6-luna
+magazines, books and albums	magazines	Newspaper	gpt-6-luna
+magic marker	magic marker	Pen	gpt-6-luna
+magic marker box	magic marker box	Box	gpt-6-luna
+mail	mail	Newspaper	gpt-6-luna
+mailbox	mailbox	Box	gpt-6-luna
+make up accesories	makeup accessories	TableTopDecor	gpt-6-luna
+makeup accessories	makeup accessories	TableTopDecor	gpt-6-luna
+mannequin	mannequin	Statue	gpt-6-luna
+mantel	mantel	ShelvingUnit	gpt-6-luna
+mantle	mantle	ShelvingUnit	gpt-6-luna
+map	map	Painting	gpt-6-luna
+mascot	mascot	Statue	gpt-6-luna
+mascots	mascots	Statue	gpt-6-luna
+mask decoration	decoration	RoomDecor	gpt-6-luna
+massage bed	massage bed	Bed	gpt-6-luna
+mat	mat	Cloth	gpt-6-luna
+mat floor	mat	Cloth	gpt-6-luna
+material	material	None	gpt-6-luna
+mattress	bed	Bed	exact
+measuring tape	measuring tape	None	gpt-6-luna
+medal	medal	RoomDecor	gpt-6-luna
+medal collection	medal collection	RoomDecor	gpt-6-luna
+media console	media console	TVStand	gpt-6-luna
+medical lamp	medical lamp	FloorLamp	gpt-6-luna
+medical object	medical object	None	gpt-6-luna
+menu	menu	Book	gpt-6-luna
+menu board	menu board	Painting	gpt-6-luna
+meshwork	meshwork	RoomDecor	gpt-6-luna
+meter	meter	AlarmClock	gpt-6-luna
+microphone	microphone	None	gpt-6-luna
+microphone accesory	microphone accessory	None	gpt-6-luna
+microphone accessory	microphone accessory	None	gpt-6-luna
+microvawe	microwave	Microwave	exact
+microwave	microwave	Microwave	exact
+microweave	microwave	Microwave	exact
+midi keyboard	keyboard piano	None	gpt-6-luna
+mini fridge	mini fridge	Fridge	gpt-6-luna
+miocrowave	microwave	Microwave	exact
+mircowave	microwave	Microwave	exact
+miror	mirror	RoomDecor	gpt-6-luna
+mirror	mirror	RoomDecor	gpt-6-luna
+mirror /otherroom	mirror /otherroom	RoomDecor	gpt-6-luna
+mirror door	mirror door	RoomDecor	gpt-6-luna
+mirror frame	mirror frame	RoomDecor	gpt-6-luna
+mirror stand	mirror	RoomDecor	gpt-6-luna
+mixer	mixer	CoffeeMachine	gpt-6-luna
+mobile	mobile	CellPhone	gpt-6-luna
+model	model	RoomDecor	gpt-6-luna
+modem	modem	Desktop	gpt-6-luna
+molding	molding	RoomDecor	gpt-6-luna
+monitor	monitor	Desktop	gpt-6-luna
+moose head/sculpture/hunting trophy	moose head/sculpture/hunting trophy	Statue	gpt-6-luna
+mop	mop	Plunger	gpt-6-luna
+mortar	mortar	Bowl	gpt-6-luna
+motion detector	motion detector	None	gpt-6-luna
+motion sensor	motion detector	None	gpt-6-luna
+motorcycle	motorcycle	None	gpt-6-luna
+mouse	mouse	Desktop	gpt-6-luna
+mousepad	mousepad	Cloth	gpt-6-luna
+mug	mug	Mug	exact
+multi-gym	gym equipment	Dumbbell	gpt-6-luna
+music album shelf	music album shelf	ShelvingUnit	gpt-6-luna
+music equipment	music equipment	CD	gpt-6-luna
+music equipment stand	music equipment stand	TVStand	gpt-6-luna
+music player	music player	CellPhone	gpt-6-luna
+music stand	music equipment stand	TVStand	gpt-6-luna
+musical equipment	music equipment	CD	gpt-6-luna
+napkin	napkin	Cloth	gpt-6-luna
+napkins	napkins	Cloth	gpt-6-luna
+newspaper	newspaper	Newspaper	exact
+newspaper basket	newspaper basket	Box	gpt-6-luna
+niche	niche	ShelvingUnit	gpt-6-luna
+nighstand	nightstand	SideTable	gpt-6-luna
+night lamp	night lamp	DeskLamp	gpt-6-luna
+night stand	nightstand	SideTable	gpt-6-luna
+night table	nightstand	SideTable	gpt-6-luna
+nightsand	nightstand	SideTable	gpt-6-luna
+nightstand	nightstand	SideTable	gpt-6-luna
+nigtstand	nightstand	SideTable	gpt-6-luna
+note	note	Newspaper	gpt-6-luna
+note board	note board	RoomDecor	gpt-6-luna
+notebook	notebook	Book	gpt-6-luna
+notebooks	notebooks	Book	gpt-6-luna
+notes	notes	Newspaper	gpt-6-luna
+noticeboard	note board	RoomDecor	gpt-6-luna
+oar	oar	BaseballBat	gpt-6-luna
+object	object	None	gpt-6-luna
+objects	objects	None	gpt-6-luna
+office chair	office chair	Chair	gpt-6-luna
+office drawer	drawers	Dresser	gpt-6-luna
+office phone	phone	CellPhone	gpt-6-luna
+office stuff	stationery	Pen	gpt-6-luna
+office table	office table	Desk	gpt-6-luna
+office utensils	utensil	Spoon	gpt-6-luna
+office wall	office wall	RoomDecor	gpt-6-luna
+oil lamp	oil lamp	DeskLamp	gpt-6-luna
+organizer drawers	drawers	Dresser	gpt-6-luna
+ornament	ornament	TableTopDecor	gpt-6-luna
+ornament flower	flower	HousePlant	gpt-6-luna
+ornament plant	plant	HousePlant	gpt-6-luna
+ornamental plant	plant	HousePlant	gpt-6-luna
+ornamental plate	plate	Plate	exact
+ornaments	ornament	TableTopDecor	gpt-6-luna
+ottoman	ottoman	Ottoman	exact
+outflow	unknown	None	gpt-6-luna
+outlet	outlet	None	gpt-6-luna
+outside	unknown	None	gpt-6-luna
+oven	oven	Microwave	gpt-6-luna
+oven and stove	oven and stove	Microwave	gpt-6-luna
+oven hood	range hood	Microwave	gpt-6-luna
+oven vent	oven vent	Microwave	gpt-6-luna
+overhang	overhang	CounterTop	gpt-6-luna
+overlay	unknown	None	gpt-6-luna
+package	package	Box	gpt-6-luna
+pad	pad	Pillow	gpt-6-luna
+painiting	painting	Painting	exact
+paint	unknown	None	gpt-6-luna
+painting	painting	Painting	exact
+painting  frame	painting frame	Painting	gpt-6-luna
+painting /otherroom	painting /otherroom	Painting	gpt-6-luna
+painting frame	painting frame	Painting	gpt-6-luna
+painting roll	painting roll	Painting	gpt-6-luna
+painting rolls	painting rolls	Painting	gpt-6-luna
+painting stuff	painting stuff	Painting	gpt-6-luna
+painting tray	painting tray	Bowl	gpt-6-luna
+paintng	painting	Painting	exact
+paintning	painting	Painting	exact
+pair of shoes	shoes	Boots	gpt-6-luna
+paiting	painting	Painting	exact
+pan	pan	Pan	exact
+panel	panel	RoomDecor	gpt-6-luna
+panel screen	panel screen	Television	gpt-6-luna
+panel wall	wall panel	RoomDecor	gpt-6-luna
+paneling	paneling	RoomDecor	gpt-6-luna
+pantry	pantry	ShelvingUnit	gpt-6-luna
+paper	paper	Newspaper	gpt-6-luna
+paper holder	paper holder	PaperTowelRoll	gpt-6-luna
+paper shelf	shelf	ShelvingUnit	gpt-6-luna
+paper storage	paper storage	Box	gpt-6-luna
+paper towel	paper towel	PaperTowelRoll	gpt-6-luna
+paper towel dispenser	paper towel dispenser	PaperTowelRoll	gpt-6-luna
+paper towel holder	paper towel holder	PaperTowelRoll	gpt-6-luna
+paper towels	paper towels	PaperTowelRoll	gpt-6-luna
+papers	papers	Newspaper	gpt-6-luna
+parapet	parapet	CounterTop	gpt-6-luna
+partial	partial	None	gpt-6-luna
+partition	partition	RoomDecor	gpt-6-luna
+patio	patio	None	gpt-6-luna
+patio chair	patio chair	Chair	gpt-6-luna
+patio floor	patio floor	None	gpt-6-luna
+pavement	pavement	None	gpt-6-luna
+paving	pavement	None	gpt-6-luna
+payment terminal	payment terminal	CreditCard	gpt-6-luna
+pc mouse	mouse	Desktop	gpt-6-luna
+pc tower	pc tower	Desktop	gpt-6-luna
+pedestal	pedestal	SideTable	gpt-6-luna
+peinting	painting	Painting	exact
+pen	pen	Pen	exact
+pen cup	pen cup	Cup	gpt-6-luna
+pen drive	pen drive	CD	gpt-6-luna
+pencil	pencil	Pencil	exact
+pencil case	pencil case	Box	gpt-6-luna
+pencil holder	pencil holder	Cup	gpt-6-luna
+pendant	pendant	DeskLamp	gpt-6-luna
+pendrive	pen drive	CD	gpt-6-luna
+perfume	perfume	Bottle	gpt-6-luna
+pet bed	pet bed	DogBed	gpt-6-luna
+pet bowl	pet bowl	Bowl	gpt-6-luna
+phillar	pillar	RoomDecor	gpt-6-luna
+phone	phone	CellPhone	gpt-6-luna
+photo	photo	Painting	gpt-6-luna
+photo mount	photo mount	Painting	gpt-6-luna
+photo mounts	photo mounts	Painting	gpt-6-luna
+photo stand	photo stand	TableTopDecor	gpt-6-luna
+photography	photo	Painting	gpt-6-luna
+photos	photos	Painting	gpt-6-luna
+piano	piano	RoomDecor	gpt-6-luna
+piano bench	piano bench	Stool	gpt-6-luna
+piano lower part	piano	RoomDecor	gpt-6-luna
+piano stool	piano stool	Stool	gpt-6-luna
+pictrure	picture	Painting	gpt-6-luna
+picture	picture	Painting	gpt-6-luna
+picture  frame	picture frame	Painting	gpt-6-luna
+picture frame	picture frame	Painting	gpt-6-luna
+pictured frame	picture frame	Painting	gpt-6-luna
+pictures	pictures	Painting	gpt-6-luna
+picure	picture	Painting	gpt-6-luna
+piillow	pillow	Pillow	exact
+pile of boxes	boxes	Box	gpt-6-luna
+pile of clothes	clothes	Cloth	gpt-6-luna
+pile of cups	cups	Cup	gpt-6-luna
+pile of magazines	pile of magazines	Newspaper	gpt-6-luna
+pile of papers	papers	Newspaper	gpt-6-luna
+pile of stuff	unknown	None	gpt-6-luna
+pillar	pillar	RoomDecor	gpt-6-luna
+pilllow	pillow	Pillow	exact
+pillow	pillow	Pillow	exact
+pillow seat	pillow seat	Ottoman	gpt-6-luna
+pillows	pillow	Pillow	exact
+ping pong table	ping pong table	DiningTable	gpt-6-luna
+pipe	pipe	Faucet	gpt-6-luna
+pipe part	pipe	Faucet	gpt-6-luna
+pipes	pipe	Faucet	gpt-6-luna
+piping	pipe	Faucet	gpt-6-luna
+pitcher	pitcher	Bottle	gpt-6-luna
+pitchfork	pitchfork	Fork	gpt-6-luna
+place mat	place mat	Cloth	gpt-6-luna
+plane	plane	None	gpt-6-luna
+plank	plank	None	gpt-6-luna
+planner	planner	Book	gpt-6-luna
+plant	plant	HousePlant	gpt-6-luna
+plant ornament	plant ornament	HousePlant	gpt-6-luna
+planter	pot	Pot	exact
+plants	plant	HousePlant	gpt-6-luna
+plasma tv	tv	Television	gpt-6-luna
+plastic bag	plastic bag	GarbageBag	gpt-6-luna
+plate	plate	Plate	exact
+plate of food	plate of food	Plate	gpt-6-luna
+plates	plates	Plate	gpt-6-luna
+platform	platform	None	gpt-6-luna
+platter	platter	Plate	gpt-6-luna
+player	music player	CellPhone	gpt-6-luna
+playpen	playpen	Bed	gpt-6-luna
+plenum box	plenum box	Box	gpt-6-luna
+pliers	pliers	None	gpt-6-luna
+plstes	plates	Plate	gpt-6-luna
+plug	plug	None	gpt-6-luna
+plumbing	plumbing	Faucet	gpt-6-luna
+plunger	plunger	Plunger	exact
+plush toy	plush toy	TeddyBear	gpt-6-luna
+podest	podium	Desk	gpt-6-luna
+podium	podium	Desk	gpt-6-luna
+pole	pole	BaseballBat	gpt-6-luna
+poles	poles	BaseballBat	gpt-6-luna
+pomp	pump	Faucet	gpt-6-luna
+pool	pool	None	gpt-6-luna
+pool stick	pool stick	BaseballBat	gpt-6-luna
+pool table	pool table	DiningTable	gpt-6-luna
+porcelain	porcelain	None	gpt-6-luna
+portrait	portrait	Painting	gpt-6-luna
+post	post	RoomDecor	gpt-6-luna
+poster	poster	Painting	gpt-6-luna
+poster figure	poster	Painting	gpt-6-luna
+pot	pot	Pot	exact
+pot lid	pot lid	Pot	gpt-6-luna
+poto mount	photo mount	Painting	gpt-6-luna
+pots	pot	Pot	exact
+potty	potty	Toilet	gpt-6-luna
+pouches	pouches	GarbageBag	gpt-6-luna
+poufe	pouffe	Ottoman	gpt-6-luna
+pouffe	pouffe	Ottoman	gpt-6-luna
+powder soap	powder soap	SoapBar	gpt-6-luna
+power breaker box	power breaker box	Box	gpt-6-luna
+power cord	power cord	None	gpt-6-luna
+power outlet	outlet	None	gpt-6-luna
+power strip	power strip	None	gpt-6-luna
+prduct box	product box	Box	gpt-6-luna
+press	press	None	gpt-6-luna
+pressure washer	pressure washer	VacuumCleaner	gpt-6-luna
+price tag	price tag	None	gpt-6-luna
+printer	printer	Desktop	gpt-6-luna
+product	product	None	gpt-6-luna
+product box	product box	Box	gpt-6-luna
+product boxes	product boxes	Box	gpt-6-luna
+products	products	None	gpt-6-luna
+projector	projector	Television	gpt-6-luna
+projector screen	projector screen	Television	gpt-6-luna
+prop	prop	RoomDecor	gpt-6-luna
+psinting	painting	Painting	exact
+public tap	drinking fountain	Faucet	gpt-6-luna
+pump	pump	Faucet	gpt-6-luna
+punchbag	punchbag	Dumbbell	gpt-6-luna
+puncher	hole puncher	None	gpt-6-luna
+puppet	puppet	TeddyBear	gpt-6-luna
+puppet cat	puppet	TeddyBear	gpt-6-luna
+purse	purse	GarbageBag	gpt-6-luna
+purses	purse	GarbageBag	gpt-6-luna
+rack	rack	ShelvingUnit	gpt-6-luna
+rack of weights	rack of weights	Dumbbell	gpt-6-luna
+rack with shoes	rack with shoes	ShelvingUnit	gpt-6-luna
+radfiator	radiator	None	gpt-6-luna
+radiator	radiator	None	gpt-6-luna
+radio	radio	Television	gpt-6-luna
+rafter	rafter	None	gpt-6-luna
+rag	rag	Cloth	gpt-6-luna
+ragdoll	ragdoll	TeddyBear	gpt-6-luna
+ragdoll cat	ragdoll cat	None	gpt-6-luna
+rail	rail	None	gpt-6-luna
+railing	railing	None	gpt-6-luna
+rain shower	showerhead	Faucet	gpt-6-luna
+rake	rake	BaseballBat	gpt-6-luna
+range hood	range hood	Microwave	gpt-6-luna
+receipt printer	receipt printer	Desktop	gpt-6-luna
+receipt spike	receipt spike	TableTopDecor	gpt-6-luna
+recessed cubby	recessed cubby	ShelvingUnit	gpt-6-luna
+recessed shelving	recessed shelving	ShelvingUnit	gpt-6-luna
+recessed wall	recessed wall	RoomDecor	gpt-6-luna
+recliner	recliner	ArmChair	gpt-6-luna
+record player	record player	CD	gpt-6-luna
+records	records	CD	gpt-6-luna
+recuperator	recuperator	None	gpt-6-luna
+recycle bin	recycle bin	GarbageCan	gpt-6-luna
+refridgerator	refrigerator	Fridge	gpt-6-luna
+refrigearator	refrigerator	Fridge	gpt-6-luna
+refrigerator	refrigerator	Fridge	gpt-6-luna
+refrigerator cabinet	refrigerator cabinet	Fridge	gpt-6-luna
+relief	relief	Statue	gpt-6-luna
+remote	remote control	RemoteControl	exact
+remote control	remote control	RemoteControl	exact
+remote controller	remote control	RemoteControl	exact
+rice cooker	rice cooker	Pot	gpt-6-luna
+riser	riser	None	gpt-6-luna
+robe	robe	Cloth	gpt-6-luna
+rock	rock	RoomDecor	gpt-6-luna
+rocking chair	rocking chair	ArmChair	gpt-6-luna
+rocking horse	rocking horse	TeddyBear	gpt-6-luna
+rocks	rock	RoomDecor	gpt-6-luna
+rod	rod	BaseballBat	gpt-6-luna
+rods	rods	BaseballBat	gpt-6-luna
+roll	roll	PaperTowelRoll	gpt-6-luna
+rolled carpet	rolled carpet	RoomDecor	gpt-6-luna
+roller blind	blinds	RoomDecor	gpt-6-luna
+rolling pin	rolling pin	Spatula	gpt-6-luna
+rolls of toilet paper	toilet paper	ToiletPaper	exact
+roof	roof	None	gpt-6-luna
+roomba	roomba	VacuumCleaner	gpt-6-luna
+rope	rope	Cloth	gpt-6-luna
+round chair	round chair	Chair	gpt-6-luna
+round cushion	round cushion	Pillow	gpt-6-luna
+router	router	Box	gpt-6-luna
+row of theater chairs	row of theater chairs	Chair	gpt-6-luna
+rug	rug	Cloth	gpt-6-luna
+ruler	ruler	Pencil	gpt-6-luna
+safe	safe	Safe	exact
+salt and pepper	salt and pepper	SaltShaker	gpt-6-luna
+salt and pepper grinder	salt and pepper grinder	SaltShaker	gpt-6-luna
+salt pepper	salt and pepper	SaltShaker	gpt-6-luna
+salver	salver	Plate	gpt-6-luna
+sandals	sandals	Boots	gpt-6-luna
+saturator	saturator	CoffeeMachine	gpt-6-luna
+sauna	sauna	None	gpt-6-luna
+sauna bowl	sauna bowl	Bowl	gpt-6-luna
+sauna ceiling	ceiling	None	gpt-6-luna
+sauna floor	floor	None	gpt-6-luna
+sauna heat rocks	sauna heat rocks	RoomDecor	gpt-6-luna
+sauna heater	sauna heater	Kettle	gpt-6-luna
+sauna oven	sauna oven	Microwave	gpt-6-luna
+sauna seat	sauna seat	Chair	gpt-6-luna
+sauna support	sauna support	ShelvingUnit	gpt-6-luna
+sauna wall	wall	None	gpt-6-luna
+saw	saw	Knife	gpt-6-luna
+saxophone	saxophone	None	gpt-6-luna
+scale	scale	None	gpt-6-luna
+scales	scale	None	gpt-6-luna
+scanner	scanner	Desktop	gpt-6-luna
+scarf	scarf	Cloth	gpt-6-luna
+schedule	schedule	Newspaper	gpt-6-luna
+schoe	shoe	Boots	gpt-6-luna
+sconce	sconce	DeskLamp	gpt-6-luna
+scoop	scoop	Ladle	gpt-6-luna
+screen	screen	Television	gpt-6-luna
+screen frame	screen frame	Television	gpt-6-luna
+screw box	screw box	Box	gpt-6-luna
+screwdriver	screwdriver	Knife	gpt-6-luna
+sculpture	sculpture	Statue	gpt-6-luna
+seat	seat	Chair	gpt-6-luna
+secretary	secretary	Desk	gpt-6-luna
+security camera	security camera	RoomDecor	gpt-6-luna
+security detector	security detector	AlarmClock	gpt-6-luna
+self-closing mechanism	self-closing mechanism	None	gpt-6-luna
+sensor	sensor	None	gpt-6-luna
+separator	separator	RoomDecor	gpt-6-luna
+set of armchairs	set of armchairs	ArmChair	gpt-6-luna
+set of boxes	set of boxes	Box	gpt-6-luna
+set of cosmetics	set of cosmetics	SoapBottle	gpt-6-luna
+set of hangers	set of hangers	Cloth	gpt-6-luna
+set of knives	set of knives	Knife	gpt-6-luna
+set of pictures	set of pictures	Painting	gpt-6-luna
+set of towels	set of towels	Cloth	gpt-6-luna
+set of valves	set of valves	Faucet	gpt-6-luna
+sewing box	sewing box	Box	gpt-6-luna
+sewing machine	sewing machine	CoffeeMachine	gpt-6-luna
+sewing set	sewing set	Box	gpt-6-luna
+sewing tools	sewing tools	None	gpt-6-luna
+shade	shade	RoomDecor	gpt-6-luna
+shade rail	shade rail	RoomDecor	gpt-6-luna
+shades	shades	RoomDecor	gpt-6-luna
+shalf	shelf	ShelvingUnit	gpt-6-luna
+shampoo	shampoo	SoapBottle	gpt-6-luna
+shedule	schedule	Newspaper	gpt-6-luna
+sheet	sheet	Cloth	gpt-6-luna
+sheet music	sheet music	Book	gpt-6-luna
+sheet music stand	sheet music stand	Desk	gpt-6-luna
+sheets	sheets	Cloth	gpt-6-luna
+sheets / clothes	sheets / clothes	Cloth	gpt-6-luna
+sheets/ clothes	sheets / clothes	Cloth	gpt-6-luna
+shelf	shelf	ShelvingUnit	gpt-6-luna
+shelf / cabinet	shelf / cabinet	ShelvingUnit	gpt-6-luna
+shelf /w art	shelf with art	ShelvingUnit	gpt-6-luna
+shelf /w clutter	shelf with clutter	ShelvingUnit	gpt-6-luna
+shelf clutter	shelf clutter	TableTopDecor	gpt-6-luna
+shelf cubby	shelf cubby	ShelvingUnit	gpt-6-luna
+shelf with art	shelf with art	ShelvingUnit	gpt-6-luna
+shelf with clutter	shelf with clutter	ShelvingUnit	gpt-6-luna
+shelf with cosmetics	shelf with cosmetics	ShelvingUnit	gpt-6-luna
+shelf with shoes	shelf with shoes	ShelvingUnit	gpt-6-luna
+shelf/cabinet	shelf / cabinet	ShelvingUnit	gpt-6-luna
+shelve	shelf	ShelvingUnit	gpt-6-luna
+shelves	shelving	ShelvingUnit	gpt-6-luna
+shelving	shelving	ShelvingUnit	gpt-6-luna
+ship model	ship model	TableTopDecor	gpt-6-luna
+ship toy	ship toy	TableTopDecor	gpt-6-luna
+shirt	shirt	Cloth	gpt-6-luna
+shisha	shisha	Vase	gpt-6-luna
+shlef	shelf	ShelvingUnit	gpt-6-luna
+shoe	shoe	Boots	gpt-6-luna
+shoe cabinet	shoe cabinet	Dresser	gpt-6-luna
+shoe case	shoe case	ShelvingUnit	gpt-6-luna
+shoe rack	shoe rack	ShelvingUnit	gpt-6-luna
+shoe shelf	shoe shelf	ShelvingUnit	gpt-6-luna
+shoehorn	shoehorn	Boots	gpt-6-luna
+shoes	shoes	Boots	gpt-6-luna
+shoes on shelf	shoes on shelf	Boots	gpt-6-luna
+shoes rack	shoes rack	ShelvingUnit	gpt-6-luna
+shop shelf	shop shelf	ShelvingUnit	gpt-6-luna
+shoulder bag	shoulder bag	GarbageBag	gpt-6-luna
+shovel	shovel	None	gpt-6-luna
+shower	shower	Faucet	gpt-6-luna
+shower  floor	shower floor	None	gpt-6-luna
+shower  knob	shower knob	Faucet	gpt-6-luna
+shower  wall	shower wall	None	gpt-6-luna
+shower bar	shower bar	Faucet	gpt-6-luna
+shower base	shower base	Sink	gpt-6-luna
+shower battery	shower battery	Faucet	gpt-6-luna
+shower bench	shower bench	Stool	gpt-6-luna
+shower cabin	shower cabin	None	gpt-6-luna
+shower cabinet	shower cabinet	Sink	gpt-6-luna
+shower caddy	shower caddy	ShelvingUnit	gpt-6-luna
+shower case	shower case	Sink	gpt-6-luna
+shower ceiling	shower ceiling	None	gpt-6-luna
+shower ceiling lamp	shower ceiling lamp	FloorLamp	gpt-6-luna
+shower cockpit	shower cockpit	None	gpt-6-luna
+shower cosmetics	shower cosmetics	SoapBottle	gpt-6-luna
+shower curtain	shower curtain	Cloth	gpt-6-luna
+shower curtain bar	shower curtain bar	RoomDecor	gpt-6-luna
+shower curtain rod	shower curtain rod	None	gpt-6-luna
+shower dial	shower dial	Faucet	gpt-6-luna
+shower door	shower door	None	gpt-6-luna
+shower door frame	shower door frame	None	gpt-6-luna
+shower door knob	shower door knob	Faucet	gpt-6-luna
+shower floor	shower floor	None	gpt-6-luna
+shower frame	shower frame	Faucet	gpt-6-luna
+shower glass	shower glass	None	gpt-6-luna
+shower grab bar	shower grab bar	None	gpt-6-luna
+shower handle	shower handle	Faucet	gpt-6-luna
+shower handrail	shower handrail	RoomDecor	gpt-6-luna
+shower hanger	shower hanger	ShelvingUnit	gpt-6-luna
+shower head	showerhead	Faucet	gpt-6-luna
+shower hose	shower hose	Faucet	gpt-6-luna
+shower hose/head	shower hose/head	Faucet	gpt-6-luna
+shower knob	shower knob	Faucet	gpt-6-luna
+shower mat	shower mat	Cloth	gpt-6-luna
+shower mirror	shower mirror	RoomDecor	gpt-6-luna
+shower pipe	shower pipe	Faucet	gpt-6-luna
+shower rail	shower rail	Faucet	gpt-6-luna
+shower rod	shower rod	RoomDecor	gpt-6-luna
+shower seat	shower seat	Stool	gpt-6-luna
+shower shelf	shower shelf	ShelvingUnit	gpt-6-luna
+shower soap shelf	shower soap shelf	ShelvingUnit	gpt-6-luna
+shower stall	shower stall	Sink	gpt-6-luna
+shower step	shower step	Stool	gpt-6-luna
+shower tap	shower tap	Faucet	gpt-6-luna
+shower tray	shower tray	Sink	gpt-6-luna
+shower tub	shower tub	Sink	gpt-6-luna
+shower utensil	shower utensil	Faucet	gpt-6-luna
+shower utensill	shower utensil	Faucet	gpt-6-luna
+shower valve	shower valve	Faucet	gpt-6-luna
+shower wall	shower wall	None	gpt-6-luna
+shower wall cubby	shower wall cubby	ShelvingUnit	gpt-6-luna
+shower window frame	shower window frame	None	gpt-6-luna
+shower-bath cabinet	shower-bath cabinet	Dresser	gpt-6-luna
+showerhead	showerhead	Faucet	gpt-6-luna
+shredder	shredder	None	gpt-6-luna
+shutter	shutter	RoomDecor	gpt-6-luna
+shutters	shutters	RoomDecor	gpt-6-luna
+side table	side table	SideTable	exact
+sideboard	sideboard	Dresser	gpt-6-luna
+sign	sign	Painting	gpt-6-luna
+silicone gun	silicone gun	SprayBottle	gpt-6-luna
+silicone tube	silicone tube	Bottle	gpt-6-luna
+sink	sink	Sink	exact
+sink cabinet	sink cabinet	Sink	gpt-6-luna
+sink pipe	sink pipe	Sink	gpt-6-luna
+sink table	sink table	Sink	gpt-6-luna
+sink tap	sink tap	Faucet	gpt-6-luna
+sink/basin	sink/basin	Sink	gpt-6-luna
+sitting bench	sitting bench	Chair	gpt-6-luna
+skateboard	skateboard	None	gpt-6-luna
+skates	skates	Boots	gpt-6-luna
+ski	ski	BaseballBat	gpt-6-luna
+skirting board	skirting board	RoomDecor	gpt-6-luna
+sky	sky	None	gpt-6-luna
+skylight	skylight	None	gpt-6-luna
+slab	slab	CounterTop	gpt-6-luna
+sled	sled	Cart	gpt-6-luna
+sledge	sledge	BaseballBat	gpt-6-luna
+sleeping bag	sleeping bag	Bed	gpt-6-luna
+sliding door	sliding door	None	gpt-6-luna
+sliding glass door	sliding glass door	RoomDecor	gpt-6-luna
+slippers	slippers	Boots	gpt-6-luna
+small table	table	DiningTable	gpt-6-luna
+small table/stand	small table/stand	SideTable	gpt-6-luna
+smoke alarm	smoke alarm	AlarmClock	gpt-6-luna
+smoke detector	smoke detector	RoomDecor	gpt-6-luna
+snack	snack	Bread	gpt-6-luna
+soap	soap	SoapBar	gpt-6-luna
+soap bottle	soap bottle	SoapBottle	exact
+soap dish	soap dish	Bowl	gpt-6-luna
+soap dish cubby	soap dish cubby	Bowl	gpt-6-luna
+soap dispenser	soap dispenser	SoapBottle	gpt-6-luna
+soap dispenser shelf in shower	soap dispenser shelf in shower	SoapBottle	gpt-6-luna
+soap tray	soap tray	Bowl	gpt-6-luna
+soapbox	soapbox	Box	gpt-6-luna
+socket	socket	None	gpt-6-luna
+socks	socks	Cloth	gpt-6-luna
+sofa	sofa	Sofa	exact
+sofa chair	sofa chair	ArmChair	gpt-6-luna
+sofa seat	sofa seat	Sofa	gpt-6-luna
+sofa set	sofa set	Sofa	gpt-6-luna
+soft chair	soft chair	ArmChair	gpt-6-luna
+solarium	solarium	RoomDecor	gpt-6-luna
+solarium door	solarium door	None	gpt-6-luna
+sombrero	sombrero	Cloth	gpt-6-luna
+sopp bottle	soap bottle	SoapBottle	exact
+sound bar	soundbar	Television	gpt-6-luna
+soundbar	soundbar	Television	gpt-6-luna
+spa armchair	spa armchair	ArmChair	gpt-6-luna
+spa bathtub	spa bathtub	Sink	gpt-6-luna
+spa bench	spa bench	Chair	gpt-6-luna
+spatula	spatula	Spatula	exact
+speaker	speaker	Television	gpt-6-luna
+speaker stand	speaker stand	TVStand	gpt-6-luna
+spice boxes	spice boxes	SaltShaker	gpt-6-luna
+spice rack	spice rack	ShelvingUnit	gpt-6-luna
+spices	spices	SaltShaker	gpt-6-luna
+spirit level	spirit level	Pen	gpt-6-luna
+sponge	sponge	DishSponge	gpt-6-luna
+spoon	spoon	Spoon	exact
+spray	spray	SprayBottle	gpt-6-luna
+spray can	spray can	SprayBottle	gpt-6-luna
+sprinkler	sprinkler	Faucet	gpt-6-luna
+square	square	None	gpt-6-luna
+stack	stack	Box	gpt-6-luna
+stack of albums	stack of albums	CD	gpt-6-luna
+stack of bags	stack of bags	GarbageBag	gpt-6-luna
+stack of binders	stack of binders	Book	gpt-6-luna
+stack of blankets	stack of blankets	Cloth	gpt-6-luna
+stack of book	stack of books	Book	gpt-6-luna
+stack of books	stack of books	Book	gpt-6-luna
+stack of books / papers	stack of books / papers	Book	gpt-6-luna
+stack of books/ papers	stack of books / papers	Book	gpt-6-luna
+stack of boxes	stack of boxes	Box	gpt-6-luna
+stack of cd's	stack of cds	CD	gpt-6-luna
+stack of cds	stack of cds	CD	gpt-6-luna
+stack of chairs	stack of chairs	Chair	gpt-6-luna
+stack of clothes	stack of clothes	Cloth	gpt-6-luna
+stack of files	stack of files	Book	gpt-6-luna
+stack of jackets	stack of jackets	Cloth	gpt-6-luna
+stack of magazines	stack of magazines	Newspaper	gpt-6-luna
+stack of music stands	stack of music stands	RoomDecor	gpt-6-luna
+stack of paper	stack of papers	Newspaper	gpt-6-luna
+stack of papers	stack of papers	Newspaper	gpt-6-luna
+stack of pillows	stack of pillows	Pillow	gpt-6-luna
+stack of plates	stack of plates	Plate	gpt-6-luna
+stack of pots	stack of pots	Pot	gpt-6-luna
+stack of product boxes	stack of product boxes	Box	gpt-6-luna
+stack of shoes	stack of shoes	Boots	gpt-6-luna
+stack of stuff	stack of stuff	RoomDecor	gpt-6-luna
+stack of t shirts	stack of t-shirts	Cloth	gpt-6-luna
+stack of t-shirts	stack of t-shirts	Cloth	gpt-6-luna
+stack of towels	stack of towels	Cloth	gpt-6-luna
+stack of trays	stack of trays	Plate	gpt-6-luna
+stack of yarns	stack of yarns	Cloth	gpt-6-luna
+stacked chair	stacked chair	Chair	gpt-6-luna
+stacked chairs	stacked chair	Chair	gpt-6-luna
+stage	stage	RoomDecor	gpt-6-luna
+stained glass	stained glass	RoomDecor	gpt-6-luna
+stair	stair	RoomDecor	gpt-6-luna
+stair frame	stair frame	ShelvingUnit	gpt-6-luna
+stair handle	stair handle	None	gpt-6-luna
+stair railing	banister	RoomDecor	gpt-6-luna
+stair step	stair step	Stool	gpt-6-luna
+stair wall	stair wall	None	gpt-6-luna
+staircaise handrail	staircase handrail	None	gpt-6-luna
+staircase	staircase	None	gpt-6-luna
+staircase handrail	staircase handrail	None	gpt-6-luna
+staircase handrair	staircase handrail	None	gpt-6-luna
+staircase trim	staircase trim	RoomDecor	gpt-6-luna
+staircase wall	staircase wall	None	gpt-6-luna
+stairs	stairs	None	gpt-6-luna
+stairs railing	stairs railing	RoomDecor	gpt-6-luna
+stairs skirt	stairs skirt	RoomDecor	gpt-6-luna
+stairs trim	stairs trim	RoomDecor	gpt-6-luna
+stairs wall	stairs wall	None	gpt-6-luna
+stairwell	stairwell	None	gpt-6-luna
+stampler	stapler	Pen	gpt-6-luna
+stand	stand	TVStand	gpt-6-luna
+stand/small table	stand/small table	SideTable	gpt-6-luna
+stapler	stapler	Pen	gpt-6-luna
+star	star	TableTopDecor	gpt-6-luna
+stationary	stationery	Pen	gpt-6-luna
+stationery	stationery	Pen	gpt-6-luna
+statue	statue	Statue	exact
+statue/art	statue/art	Statue	gpt-6-luna
+steel plate	steel plate	Plate	gpt-6-luna
+step	step	None	gpt-6-luna
+step stool	step stool	Stool	gpt-6-luna
+stereo	stereo	Television	gpt-6-luna
+stereo set	stereo set	CD	gpt-6-luna
+stick	stick	BaseballBat	gpt-6-luna
+sticker book	sticker book	Book	gpt-6-luna
+sticky notes	sticky notes	Newspaper	gpt-6-luna
+stole	stole	Stool	gpt-6-luna
+stoll	stole	Stool	gpt-6-luna
+stone	stone	RoomDecor	gpt-6-luna
+stone bench	stone bench	Chair	gpt-6-luna
+stone support structure	stone support structure	Statue	gpt-6-luna
+stones	stones	None	gpt-6-luna
+stonework	stonework	RoomDecor	gpt-6-luna
+stoo	stool	Stool	exact
+stool	stool	Stool	exact
+stools	stools	Stool	gpt-6-luna
+storage	storage	ShelvingUnit	gpt-6-luna
+storage bin	storage bin	Box	gpt-6-luna
+storage box	storage box	Box	gpt-6-luna
+storage cabinet	storage cabinet	ShelvingUnit	gpt-6-luna
+storage shelving	storage shelving	ShelvingUnit	gpt-6-luna
+storage space	storage space	ShelvingUnit	gpt-6-luna
+storage unit	storage unit	ShelvingUnit	gpt-6-luna
+stove	stove	Microwave	gpt-6-luna
+stove and oven	oven	Microwave	gpt-6-luna
+stove door	door	None	gpt-6-luna
+stove utensil	utensil	Spoon	gpt-6-luna
+stove utensils	utensil	Spoon	gpt-6-luna
+stovetop	stovetop	CounterTop	gpt-6-luna
+strands	strings	None	gpt-6-luna
+stricker book	book	Book	exact
+strings	strings	None	gpt-6-luna
+stripes	decoration	RoomDecor	gpt-6-luna
+stroke	stroke	None	gpt-6-luna
+strongbox	strongbox	Safe	gpt-6-luna
+stuffed animal	stuffed animal	TeddyBear	gpt-6-luna
+stuffed duck	stuffed animal	TeddyBear	gpt-6-luna
+subwoofer	subwoofer	RoomDecor	gpt-6-luna
+suitcase	luggage	Box	gpt-6-luna
+sunbed	sunbed	Bed	gpt-6-luna
+support	support	CounterTop	gpt-6-luna
+support beam	support beam	None	gpt-6-luna
+support stand	stand	TVStand	gpt-6-luna
+supporting beam	support beam	None	gpt-6-luna
+supporting structure	support	CounterTop	gpt-6-luna
+surface	surface	CounterTop	gpt-6-luna
+surfboard	surfboard	None	gpt-6-luna
+sweets bowl	bowl	Bowl	exact
+swing	swing	Chair	gpt-6-luna
+switch	switch	RoomDecor	gpt-6-luna
+switches	switch	RoomDecor	gpt-6-luna
+swivel chair	swivel chair	Chair	gpt-6-luna
+t shirt	t-shirt	Cloth	gpt-6-luna
+t-shirt	t-shirt	Cloth	gpt-6-luna
+table	table	DiningTable	gpt-6-luna
+table /w books	table	DiningTable	gpt-6-luna
+table border	unknown	None	gpt-6-luna
+table chair	chair	Chair	exact
+table cloth	table cloth	Cloth	gpt-6-luna
+table clutter	clutter	RoomDecor	gpt-6-luna
+table lamp	table lamp	DeskLamp	gpt-6-luna
+table on wheels	table	DiningTable	gpt-6-luna
+table pad	table pad	Cloth	gpt-6-luna
+table plant	plant	HousePlant	gpt-6-luna
+table shelf	shelf	ShelvingUnit	gpt-6-luna
+table stand	table stand	TVStand	gpt-6-luna
+table tennis table	table tennis table	DiningTable	gpt-6-luna
+table top	table	DiningTable	gpt-6-luna
+table tray	tray	Plate	gpt-6-luna
+table vase	vase	Vase	exact
+tablecloth	table cloth	Cloth	gpt-6-luna
+tablet	tablet	CellPhone	gpt-6-luna
+tabletop	table	DiningTable	gpt-6-luna
+tabletop box	box	Box	exact
+tabletop games	game	None	gpt-6-luna
+tabletop trinket	trinket	TableTopDecor	gpt-6-luna
+tableware	flatware	Fork	gpt-6-luna
+tailet	toilet	Toilet	exact
+tambourine	tambourine	None	gpt-6-luna
+tank	tank	None	gpt-6-luna
+tap	tap	Faucet	gpt-6-luna
+tap dial	knob	None	gpt-6-luna
+tap/ water source	tap	Faucet	gpt-6-luna
+tapestry	tapestry	RoomDecor	gpt-6-luna
+tea box	box	Box	exact
+tea boxes	boxes	Box	gpt-6-luna
+tea set	tea set	Cup	gpt-6-luna
+teapot	teapot	Kettle	gpt-6-luna
+teaset	tea set	Cup	gpt-6-luna
+teddy bear	stuffed animal	TeddyBear	gpt-6-luna
+teepee	toilet paper	ToiletPaper	exact
+telephone	telephone	CellPhone	gpt-6-luna
+telephpne	telephone	CellPhone	gpt-6-luna
+telescope	telescope	RoomDecor	gpt-6-luna
+temperature control	thermostat	RoomDecor	gpt-6-luna
+tennis racket	tennis racket	TennisRacket	exact
+tent	tent	RoomDecor	gpt-6-luna
+terrace	terrace	None	gpt-6-luna
+terrace door	door	None	gpt-6-luna
+therapeutic chair	chair	Chair	exact
+thermal mug	mug	Mug	exact
+thermometer	thermometer	RoomDecor	gpt-6-luna
+thermostat	thermostat	RoomDecor	gpt-6-luna
+threadmill	treadmill	Dumbbell	gpt-6-luna
+three	three	None	gpt-6-luna
+throw blanket	throw blanket	Cloth	gpt-6-luna
+tile	tile	RoomDecor	gpt-6-luna
+tiled floor	floor	None	gpt-6-luna
+tiled wall	wall	None	gpt-6-luna
+tiles	tiles	None	gpt-6-luna
+tiling	tiles	None	gpt-6-luna
+tin	box	Box	exact
+tire	tire	None	gpt-6-luna
+tisse box	tissue box	TissueBox	exact
+tissue	tissue	TissueBox	gpt-6-luna
+tissue box	tissue box	TissueBox	exact
+tissues	tissue	TissueBox	gpt-6-luna
+title	title	None	gpt-6-luna
+toaster	toaster	Toaster	exact
+toaster oven	toaster oven	Toaster	gpt-6-luna
+toester	toaster	Toaster	exact
+toiled	toilet	Toilet	exact
+toiled paper	toilet paper	ToiletPaper	exact
+toilet	toilet	Toilet	exact
+toilet bin	trash can	GarbageCan	gpt-6-luna
+toilet bowl brush holder	toilet brush holder	Plunger	gpt-6-luna
+toilet brush	toilet brush	Plunger	gpt-6-luna
+toilet brush holder	toilet brush holder	Plunger	gpt-6-luna
+toilet cabinet	cabinet	ShelvingUnit	gpt-6-luna
+toilet cleaner	toilet cleaner	SprayBottle	gpt-6-luna
+toilet counter	counter	CounterTop	gpt-6-luna
+toilet flush	handle	None	gpt-6-luna
+toilet handle	handle	None	gpt-6-luna
+toilet holder	toilet brush holder	Plunger	gpt-6-luna
+toilet paper	toilet paper	ToiletPaper	exact
+toilet paper dispenser	toilet paper dispenser	ToiletPaper	gpt-6-luna
+toilet paper holder	toilet paper dispenser	ToiletPaper	gpt-6-luna
+toilet paper stand	toilet paper dispenser	ToiletPaper	gpt-6-luna
+toilet plunger	plunger	Plunger	exact
+toilet seat	toilet seat	Toilet	gpt-6-luna
+toilet sink	sink	Sink	exact
+toilet sliding door	door	None	gpt-6-luna
+toilet utensil	utensil	Spoon	gpt-6-luna
+toilete	toilet	Toilet	exact
+toilete brush	toilet brush	Plunger	gpt-6-luna
+toilete paper holder	toilet paper dispenser	ToiletPaper	gpt-6-luna
+toiletry	toiletry	SoapBar	gpt-6-luna
+toiletry bag	toiletry bag	Box	gpt-6-luna
+toliet	toilet	Toilet	exact
+tolilet	toilet	Toilet	exact
+tool	tool	None	gpt-6-luna
+tool board	tool rack	ShelvingUnit	gpt-6-luna
+tool box	tool box	Box	gpt-6-luna
+tool rack	tool rack	ShelvingUnit	gpt-6-luna
+toolbox	tool box	Box	gpt-6-luna
+tools	tool	None	gpt-6-luna
+toothbrush	toothbrush	SoapBar	gpt-6-luna
+toothbrush cup	cup	Cup	exact
+toothbrush holder	cup	Cup	exact
+toothpaste	toothpaste	SoapBottle	gpt-6-luna
+torch	torch	Candle	gpt-6-luna
+toster	toaster	Toaster	exact
+towel	towel	Cloth	gpt-6-luna
+towel bar	towel bar	RoomDecor	gpt-6-luna
+towel bar shelf	shelf	ShelvingUnit	gpt-6-luna
+towel basket	basket	LaundryHamper	gpt-6-luna
+towel box	box	Box	exact
+towel hang	towel bar	RoomDecor	gpt-6-luna
+towel hanger	towel bar	RoomDecor	gpt-6-luna
+towel holder	towel bar	RoomDecor	gpt-6-luna
+towel paper dispenser	toilet paper dispenser	ToiletPaper	gpt-6-luna
+towel paper holder	toilet paper dispenser	ToiletPaper	gpt-6-luna
+towel rack	towel bar	RoomDecor	gpt-6-luna
+towel rail	towel bar	RoomDecor	gpt-6-luna
+towel ring	towel ring	RoomDecor	gpt-6-luna
+towel rod	towel bar	RoomDecor	gpt-6-luna
+towel shelf	shelf	ShelvingUnit	gpt-6-luna
+towell	towel	Cloth	gpt-6-luna
+towels	towel	Cloth	gpt-6-luna
+towels in a basket	basket	LaundryHamper	gpt-6-luna
+toy	toy	TeddyBear	gpt-6-luna
+toy /otherroom	toy	TeddyBear	gpt-6-luna
+toy airplane	toy	TeddyBear	gpt-6-luna
+toy car	toy	TeddyBear	gpt-6-luna
+toy cars	toy	TeddyBear	gpt-6-luna
+toy duck	toy	TeddyBear	gpt-6-luna
+toy mickey mouse	toy	TeddyBear	gpt-6-luna
+toy trailer	toy	TeddyBear	gpt-6-luna
+toy train	toy	TeddyBear	gpt-6-luna
+toys	toy	TeddyBear	gpt-6-luna
+track	toy	TeddyBear	gpt-6-luna
+traffic cone	traffic cone	RoomDecor	gpt-6-luna
+training bench	weight bench	Dumbbell	gpt-6-luna
+training mat	training mat	Cloth	gpt-6-luna
+trampoline	trampoline	None	gpt-6-luna
+trascan	trash can	GarbageCan	gpt-6-luna
+trash	trash can	GarbageCan	gpt-6-luna
+trash  bin	trash can	GarbageCan	gpt-6-luna
+trash bag	trash bag	GarbageBag	gpt-6-luna
+trash bin	trash can	GarbageCan	gpt-6-luna
+trash can	trash can	GarbageCan	gpt-6-luna
+trashcan	trash can	GarbageCan	gpt-6-luna
+tray	tray	Plate	gpt-6-luna
+treadmill	treadmill	Dumbbell	gpt-6-luna
+tree	tree	HousePlant	gpt-6-luna
+tree branch	tree branch	HousePlant	gpt-6-luna
+trimmer	trimmer	None	gpt-6-luna
+trinket	trinket	TableTopDecor	gpt-6-luna
+tripod	tripod	RoomDecor	gpt-6-luna
+trofeum	trophy	TableTopDecor	gpt-6-luna
+troley	trolley	Cart	gpt-6-luna
+trolley	trolley	Cart	gpt-6-luna
+trombone	trombone	RoomDecor	gpt-6-luna
+trophies	trophy	TableTopDecor	gpt-6-luna
+trophy	trophy	TableTopDecor	gpt-6-luna
+trough	trough	Bowl	gpt-6-luna
+trumpet	trumpet	None	gpt-6-luna
+trumpet stand	stand	TVStand	gpt-6-luna
+tub	bathtub	Sink	gpt-6-luna
+tube	tv	Television	gpt-6-luna
+tv	tv	Television	gpt-6-luna
+tv cabinet	tv stand	TVStand	exact
+tv decoder	tv remote	RemoteControl	gpt-6-luna
+tv led	tv	Television	gpt-6-luna
+tv remote	tv remote	RemoteControl	gpt-6-luna
+tv remote control	tv remote	RemoteControl	gpt-6-luna
+tv stand	tv stand	TVStand	exact
+tv stand door	door	None	gpt-6-luna
+tv table	tv stand	TVStand	exact
+twigs in vase	plant	HousePlant	gpt-6-luna
+typewriter	typewriter	Laptop	gpt-6-luna
+ubnknown/ probably clothes	clothes	Cloth	gpt-6-luna
+uknknown	unknown	None	gpt-6-luna
+uknown	unknown	None	gpt-6-luna
+uknown device	unknown	None	gpt-6-luna
+ukulele	ukulele	None	gpt-6-luna
+umbrella	umbrella	Cloth	gpt-6-luna
+umbrella stand	umbrella stand	Vase	gpt-6-luna
+umbrellas	umbrella	Cloth	gpt-6-luna
+umknown	unknown	None	gpt-6-luna
+unkknown	unknown	None	gpt-6-luna
+unknaown	unknown	None	gpt-6-luna
+unknnown	unknown	None	gpt-6-luna
+unknon	unknown	None	gpt-6-luna
+unknow	unknown	None	gpt-6-luna
+unknowm	unknown	None	gpt-6-luna
+unknown	unknown	None	gpt-6-luna
+unknown /otherroom	unknown	None	gpt-6-luna
+unknown /outside	unknown	None	gpt-6-luna
+unknown /probably cup	cup	Cup	exact
+unknown cluter	clutter	RoomDecor	gpt-6-luna
+unknown clutter	clutter	RoomDecor	gpt-6-luna
+unknown countertop item	unknown	None	gpt-6-luna
+unknown device	unknown	None	gpt-6-luna
+unknown facility	unknown	None	gpt-6-luna
+unknown kitchen appliance	kitchen appliance	Microwave	gpt-6-luna
+unknown kitchen stuff	unknown	None	gpt-6-luna
+unknown machines	appliance	None	gpt-6-luna
+unknown office stuff	unknown	None	gpt-6-luna
+unknown picture/window	picture	Painting	gpt-6-luna
+unknown stuff	unknown	None	gpt-6-luna
+unknown wall	wall	None	gpt-6-luna
+"unknown"""	unknown	None	gpt-6-luna
+unknown/	unknown	None	gpt-6-luna
+unknown/ a pie?	food	None	gpt-6-luna
+unknown/ bin?	bin	GarbageCan	gpt-6-luna
+unknown/ pile of something	clutter	RoomDecor	gpt-6-luna
+unknown/ proably cup	cup	Cup	exact
+unknown/ probably a book	book	Book	exact
+unknown/ probably advertisement	magazine	Newspaper	gpt-6-luna
+unknown/ probably air refresher	air freshener	SprayBottle	gpt-6-luna
+unknown/ probably air vent	vent	RoomDecor	gpt-6-luna
+unknown/ probably air vent fan	fan	RoomDecor	gpt-6-luna
+unknown/ probably albums	album	Book	gpt-6-luna
+unknown/ probably attic entrance	door	None	gpt-6-luna
+unknown/ probably bag	bag	GarbageBag	gpt-6-luna
+unknown/ probably basket	basket	LaundryHamper	gpt-6-luna
+unknown/ probably bin	bin	GarbageCan	gpt-6-luna
+unknown/ probably board	board	TableTopDecor	gpt-6-luna
+unknown/ probably board games	game	None	gpt-6-luna
+unknown/ probably boiler	boiler	Kettle	gpt-6-luna
+unknown/ probably book	book	Book	exact
+unknown/ probably books	book	Book	exact
+unknown/ probably books or albums	book	Book	exact
+unknown/ probably bottle	bottle	Bottle	exact
+unknown/ probably bowl	bowl	Bowl	exact
+unknown/ probably box	box	Box	exact
+unknown/ probably cabinet	cabinet	ShelvingUnit	gpt-6-luna
+unknown/ probably calculator	calculator	CellPhone	gpt-6-luna
+unknown/ probably candle	candle	Candle	exact
+unknown/ probably candle stand	candle	Candle	exact
+unknown/ probably candles	candle	Candle	exact
+unknown/ probably canopy	canopy	Bed	gpt-6-luna
+unknown/ probably casket	casket	Box	gpt-6-luna
+unknown/ probably charger	charger	CellPhone	gpt-6-luna
+unknown/ probably clock	clock	AlarmClock	gpt-6-luna
+unknown/ probably clothes	clothes	Cloth	gpt-6-luna
+unknown/ probably coffee machine	coffee machine	CoffeeMachine	exact
+unknown/ probably computer	computer	Desktop	gpt-6-luna
+unknown/ probably coocking books	book	Book	exact
+unknown/ probably cookies	food	None	gpt-6-luna
+unknown/ probably cosmetic	cosmetics	SoapBottle	gpt-6-luna
+unknown/ probably cosmetics	cosmetics	SoapBottle	gpt-6-luna
+unknown/ probably cups	cups	Cup	gpt-6-luna
+unknown/ probably decoration	decoration	RoomDecor	gpt-6-luna
+unknown/ probably decorative plant	decorative plant	HousePlant	gpt-6-luna
+unknown/ probably desk or box	box	Box	exact
+unknown/ probably dinnerware	flatware	Fork	gpt-6-luna
+unknown/ probably dishwasher	dishwasher	WashingMachine	gpt-6-luna
+unknown/ probably drum	drum	RoomDecor	gpt-6-luna
+unknown/ probably drums	drum	RoomDecor	gpt-6-luna
+unknown/ probably fan vent	fan	RoomDecor	gpt-6-luna
+unknown/ probably fire alarm	fire alarm	AlarmClock	gpt-6-luna
+unknown/ probably fire detector	smoke detector	RoomDecor	gpt-6-luna
+unknown/ probably fire sprinkler	sprinkler	Faucet	gpt-6-luna
+unknown/ probably foam	foam	DishSponge	gpt-6-luna
+unknown/ probably folded table	table	DiningTable	gpt-6-luna
+unknown/ probably frame	frame	Painting	gpt-6-luna
+unknown/ probably framed picture	picture	Painting	gpt-6-luna
+unknown/ probably fridge	refrigerator	Fridge	gpt-6-luna
+unknown/ probably glasses	glasses	Cup	gpt-6-luna
+unknown/ probably hand grab	unknown	None	gpt-6-luna
+unknown/ probably hat	hat	Cloth	gpt-6-luna
+unknown/ probably heater	heater	Toaster	gpt-6-luna
+unknown/ probably home theater player	tv	Television	gpt-6-luna
+unknown/ probably jar	jar	Bottle	gpt-6-luna
+unknown/ probably lamp	lamp	FloorLamp	gpt-6-luna
+unknown/ probably letters	papers	Newspaper	gpt-6-luna
+unknown/ probably liquid soap	soap	SoapBar	gpt-6-luna
+unknown/ probably magazine	magazine	Newspaper	gpt-6-luna
+unknown/ probably monitor	monitor	Desktop	gpt-6-luna
+unknown/ probably napkins	napkins	Cloth	gpt-6-luna
+unknown/ probably notebook	notebook	Book	gpt-6-luna
+unknown/ probably paper towel dispenser	paper towels	PaperTowelRoll	gpt-6-luna
+unknown/ probably paper towel holder	paper towels	PaperTowelRoll	gpt-6-luna
+unknown/ probably pipe	pipe	Faucet	gpt-6-luna
+unknown/ probably plate	plate	Plate	exact
+unknown/ probably pot	pot	Pot	exact
+unknown/ probably printer	printer	Desktop	gpt-6-luna
+unknown/ probably radio	radio	Television	gpt-6-luna
+unknown/ probably rug	rug	Cloth	gpt-6-luna
+unknown/ probably scarf	scarf	Cloth	gpt-6-luna
+unknown/ probably security detector	security detector	AlarmClock	gpt-6-luna
+unknown/ probably shampoo	shampoo	SoapBottle	gpt-6-luna
+unknown/ probably sheet	sheet	Cloth	gpt-6-luna
+unknown/ probably sheets	sheet	Cloth	gpt-6-luna
+unknown/ probably shelf	shelf	ShelvingUnit	gpt-6-luna
+unknown/ probably shower cabine	shower	Faucet	gpt-6-luna
+unknown/ probably shower gel	shampoo	SoapBottle	gpt-6-luna
+unknown/ probably sitting pillow	pillow	Pillow	exact
+unknown/ probably soap	soap	SoapBar	gpt-6-luna
+unknown/ probably sofa	sofa	Sofa	exact
+unknown/ probably solarium chair	chair	Chair	exact
+unknown/ probably stand	stand	TVStand	gpt-6-luna
+unknown/ probably table lamp	table lamp	DeskLamp	gpt-6-luna
+unknown/ probably tank	tank	None	gpt-6-luna
+unknown/ probably telephone	telephone	CellPhone	gpt-6-luna
+unknown/ probably tissue dispenser	tissue	TissueBox	gpt-6-luna
+unknown/ probably wall lamp	wall lamp	DeskLamp	gpt-6-luna
+unknown/ probably washing powder	washing powder	SoapBar	gpt-6-luna
+unknown/ probably washing soap	soap	SoapBar	gpt-6-luna
+unknown/ probaby albums	albums	Book	gpt-6-luna
+unknown// probably fire sprinkler	fire sprinkler	None	gpt-6-luna
+unknown/probably cabinet	cabinet	ShelvingUnit	gpt-6-luna
+unknown/probably decoration	decoration	RoomDecor	gpt-6-luna
+unknown/remove	unknown/remove	None	gpt-6-luna
+unknwn	unknown	None	gpt-6-luna
+unknwom	unknown	None	gpt-6-luna
+unknwon	unknown	None	gpt-6-luna
+unkown	unknown	None	gpt-6-luna
+unkown clutter	clutter	RoomDecor	gpt-6-luna
+ups	unknown	None	gpt-6-luna
+urinal	urinal	Toilet	gpt-6-luna
+utensil	utensil	Spoon	gpt-6-luna
+vaccum cleaner	vacuum cleaner	VacuumCleaner	exact
+vacuum cleaner	vacuum cleaner	VacuumCleaner	exact
+valve	plumbing	Faucet	gpt-6-luna
+vanity	vanity	CounterTop	gpt-6-luna
+vanity table	vanity	CounterTop	gpt-6-luna
+vase	vase	Vase	exact
+vase with flower	flower	HousePlant	gpt-6-luna
+vegetables	vegetables	Lettuce	gpt-6-luna
+vegetation	plant	HousePlant	gpt-6-luna
+vent	vent	RoomDecor	gpt-6-luna
+vent pipe	pipe	Faucet	gpt-6-luna
+ventialtion	ventilation	RoomDecor	gpt-6-luna
+ventilation	ventilation	RoomDecor	gpt-6-luna
+ventilation hood	ventilation hood	Microwave	gpt-6-luna
+ventilation pipe	pipe	Faucet	gpt-6-luna
+ventilator	ventilation	RoomDecor	gpt-6-luna
+vese	vessel	Vase	gpt-6-luna
+vessel	vessel	Vase	gpt-6-luna
+vessel sink	vessel sink	Sink	gpt-6-luna
+vice	unknown	None	gpt-6-luna
+video cassette	cassette	CD	gpt-6-luna
+vinyl records	vinyl records	CD	gpt-6-luna
+violin	violin	None	gpt-6-luna
+violin case	violin case	Box	gpt-6-luna
+wadrobe	wardrobe	Dresser	gpt-6-luna
+waffle iron	waffle iron	Toaster	gpt-6-luna
+wal	wall	None	gpt-6-luna
+wal hanging decoration	decoration	RoomDecor	gpt-6-luna
+wall	wall	None	gpt-6-luna
+wall  clock	wall clock	AlarmClock	gpt-6-luna
+wall  lamp	wall lamp	DeskLamp	gpt-6-luna
+wall /otheroom	wall	None	gpt-6-luna
+wall /outside	wall /outside	None	gpt-6-luna
+wall balk	wall	None	gpt-6-luna
+wall balks	wall	None	gpt-6-luna
+wall beam	wall beam	RoomDecor	gpt-6-luna
+wall board	wall board	Painting	gpt-6-luna
+wall cabinet	wall cabinet	ShelvingUnit	gpt-6-luna
+wall clock	wall clock	AlarmClock	gpt-6-luna
+wall control	wall control	RemoteControl	gpt-6-luna
+wall controll	wall control	RemoteControl	gpt-6-luna
+wall controller	wall control	RemoteControl	gpt-6-luna
+wall coping	wall	None	gpt-6-luna
+wall corridor	wall	None	gpt-6-luna
+wall cubby	wall cubby	ShelvingUnit	gpt-6-luna
+wall decoration	picture	Painting	gpt-6-luna
+wall detail	wall detail	RoomDecor	gpt-6-luna
+wall device	wall electronics	Television	gpt-6-luna
+wall electronic	wall electronics	Television	gpt-6-luna
+wall electronics	wall electronics	Television	gpt-6-luna
+wall frame	picture	Painting	gpt-6-luna
+wall hanger	wall hanger	RoomDecor	gpt-6-luna
+wall hanging decoration	wall hanging decoration	Painting	gpt-6-luna
+wall hanging organizer	wall hanger	RoomDecor	gpt-6-luna
+wall indent	wall indent	RoomDecor	gpt-6-luna
+wall lamp	wall lamp	DeskLamp	gpt-6-luna
+wall light	wall lamp	DeskLamp	gpt-6-luna
+wall lmap	wall lamp	DeskLamp	gpt-6-luna
+wall niche	wall hanging decoration	Painting	gpt-6-luna
+wall of green	wall	None	gpt-6-luna
+wall outside	wall outside	None	gpt-6-luna
+wall painting	painting	Painting	exact
+wall panel	wall panel	RoomDecor	gpt-6-luna
+wall panel frame	wall panel frame	Painting	gpt-6-luna
+wall post	wall post	RoomDecor	gpt-6-luna
+wall shelf	wall shelf	ShelvingUnit	gpt-6-luna
+wall sign	wall sign	Painting	gpt-6-luna
+wall sing	wall sign	Painting	gpt-6-luna
+wall soap shelf	wall soap shelf	ShelvingUnit	gpt-6-luna
+wall statue	wall statue	Statue	gpt-6-luna
+wall sticker	decoration	RoomDecor	gpt-6-luna
+wall toilet paper	wall toilet paper	ToiletPaper	gpt-6-luna
+wall top	wall top	RoomDecor	gpt-6-luna
+wall tv	wall tv	Television	gpt-6-luna
+wall vent	vent	RoomDecor	gpt-6-luna
+wallkitchen island	wall	None	gpt-6-luna
+walll	wall	None	gpt-6-luna
+wardeobe	wardrobe	Dresser	gpt-6-luna
+wardeobe door	wardrobe	Dresser	gpt-6-luna
+warderobe	wardrobe	Dresser	gpt-6-luna
+wardobe	wardrobe	Dresser	gpt-6-luna
+wardrobe	wardrobe	Dresser	gpt-6-luna
+wardrobe accesories	wardrobe	Dresser	gpt-6-luna
+wardrobe door	wardrobe	Dresser	gpt-6-luna
+wardrobe door frame	wardrobe	Dresser	gpt-6-luna
+wardrobe drawer	drawer	Dresser	gpt-6-luna
+wardrobe mirror	mirror	RoomDecor	gpt-6-luna
+wardrobe shelf	shelf	ShelvingUnit	gpt-6-luna
+wardrobe sliding door	sliding door	None	gpt-6-luna
+wash basin	washbasin	Sink	gpt-6-luna
+wash basin cabinet	wash cabinet	Sink	gpt-6-luna
+wash cabinet	wash cabinet	Sink	gpt-6-luna
+washbasin	washbasin	Sink	gpt-6-luna
+washbasin cabinet	wash cabinet	Sink	gpt-6-luna
+washbasin counter	washbasin counter	Sink	gpt-6-luna
+washbasin countertop	washbasin counter	Sink	gpt-6-luna
+washbasin table	washbasin counter	Sink	gpt-6-luna
+washcloth	washcloth	Cloth	gpt-6-luna
+washdisher machine	dishwasher	WashingMachine	gpt-6-luna
+washer dryer	washer-dryer	WashingMachine	gpt-6-luna
+washer-dryer	washer-dryer	WashingMachine	gpt-6-luna
+washing container	container	Box	gpt-6-luna
+washing liquid	detergent	SoapBottle	gpt-6-luna
+washing machine	washing machine	WashingMachine	exact
+washing machine and dryer	washing machine and dryer	WashingMachine	gpt-6-luna
+washing powder	washing powder	SoapBar	gpt-6-luna
+washing stuff	washing stuff	WashingMachine	gpt-6-luna
+watch	watch	Watch	exact
+water basin	water basin	Sink	gpt-6-luna
+water bottle	bottle	Bottle	exact
+water dispenser	water dispenser	CoffeeMachine	gpt-6-luna
+water fountain	water fountain	Faucet	gpt-6-luna
+water heater	water heater	None	gpt-6-luna
+water meter	water meter	Faucet	gpt-6-luna
+water outlet	water outlet	Faucet	gpt-6-luna
+water pump	water pump	Faucet	gpt-6-luna
+water tank	water tank	None	gpt-6-luna
+watering can	watering can	SprayBottle	gpt-6-luna
+weight	weight	Dumbbell	gpt-6-luna
+weight bench	weight bench	Dumbbell	gpt-6-luna
+weights	weights	Dumbbell	gpt-6-luna
+wheel	wheel	None	gpt-6-luna
+wheelbarrow	wheelbarrow	Cart	gpt-6-luna
+whine shelf	whine shelf	ShelvingUnit	gpt-6-luna
+whiteboard	whiteboard	RoomDecor	gpt-6-luna
+widnow frame	window frame	RoomDecor	gpt-6-luna
+wifi repeater	wifi router	None	gpt-6-luna
+wifi router	wifi router	None	gpt-6-luna
+wifi transmitter	wifi router	None	gpt-6-luna
+wind chime	decoration	RoomDecor	gpt-6-luna
+windo	window	None	gpt-6-luna
+windoe frame	window frame	RoomDecor	gpt-6-luna
+windoow shade	window shade	Cloth	gpt-6-luna
+windor	window	None	gpt-6-luna
+window	window	None	gpt-6-luna
+window  curtain	window curtain	Cloth	gpt-6-luna
+window  frame	window frame	RoomDecor	gpt-6-luna
+window  glass	window glass	None	gpt-6-luna
+window  shade	window shade	Cloth	gpt-6-luna
+window /otherroom	window /otherroom	None	gpt-6-luna
+window /outside	window /outside	RoomDecor	gpt-6-luna
+window /wall	window	None	gpt-6-luna
+window bars	window	None	gpt-6-luna
+window behind shutters	window	None	gpt-6-luna
+window blinds	blinds	RoomDecor	gpt-6-luna
+window curtain	window curtain	Cloth	gpt-6-luna
+window curtain bar	window curtain	Cloth	gpt-6-luna
+window fame	window frame	RoomDecor	gpt-6-luna
+window fram	window frame	RoomDecor	gpt-6-luna
+window frame	window frame	RoomDecor	gpt-6-luna
+window frame /otherroom	window frame /otherroom	RoomDecor	gpt-6-luna
+window glass	window glass	None	gpt-6-luna
+window glass /outside	window	None	gpt-6-luna
+window pane	window	None	gpt-6-luna
+window panel	window	None	gpt-6-luna
+window panes	window	None	gpt-6-luna
+window place	window	None	gpt-6-luna
+window rame	window	None	gpt-6-luna
+window seat	window seat	Chair	gpt-6-luna
+window shade	window shade	Cloth	gpt-6-luna
+window shades	window shade	Cloth	gpt-6-luna
+window shutter	window shutter	None	gpt-6-luna
+window shutters	window shutters	RoomDecor	gpt-6-luna
+window sill	window frame	RoomDecor	gpt-6-luna
+window valence	window valence	RoomDecor	gpt-6-luna
+window/door	window/door	RoomDecor	gpt-6-luna
+windowframe	window frame	RoomDecor	gpt-6-luna
+windown frame	window frame	RoomDecor	gpt-6-luna
+windows	window	None	gpt-6-luna
+windows frame	window frame	RoomDecor	gpt-6-luna
+windowsil	window frame	RoomDecor	gpt-6-luna
+windowsill	window frame	RoomDecor	gpt-6-luna
+windw frame	window frame	RoomDecor	gpt-6-luna
+wine	wine	WineBottle	gpt-6-luna
+wine bottle	wine bottle	WineBottle	exact
+wine cabinet	wine cabinet	ShelvingUnit	gpt-6-luna
+wine rack	wine rack	ShelvingUnit	gpt-6-luna
+wine refrigerator	refrigerator	Fridge	gpt-6-luna
+wine storage	wine storage	ShelvingUnit	gpt-6-luna
+winndow	window	None	gpt-6-luna
+winndow  frame	window frame	RoomDecor	gpt-6-luna
+wire	wire	None	gpt-6-luna
+wood	wood	None	gpt-6-luna
+wood burner	fireplace	RoomDecor	gpt-6-luna
+wood frame	frame	Painting	gpt-6-luna
+wooden balk	wood	None	gpt-6-luna
+wooden panel	panel	RoomDecor	gpt-6-luna
+wool	cloth	Cloth	exact
+woor frame	frame	Painting	gpt-6-luna
+workout bike	workout bike	Dumbbell	gpt-6-luna
+workout weight	weights	Dumbbell	gpt-6-luna
+workstation	workstation	Desk	gpt-6-luna
+worktop	worktop	CounterTop	gpt-6-luna
+wreath	wreath	RoomDecor	gpt-6-luna
+wrench	wrench	None	gpt-6-luna
+yoga mat	yoga mat	Cloth	gpt-6-luna
+~aper	unknown	None	gpt-6-luna
+łamp	lamp	FloorLamp	gpt-6-luna
+śign	sign	Painting	gpt-6-luna

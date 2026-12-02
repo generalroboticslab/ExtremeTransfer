@@ -1,0 +1,18 @@
+# @package _global_
+
+defaults:
+  - target
+  - /collect
+  - _self_
+
+habitat:
+  dataset:
+    data_path: data/objectnav/hm3d/v2/{split}/{split}.json.gz
+  task:
+    measurements:
+      top_down_map:
+        map_resolution: 500
+
+habitat_baselines:
+  eval:
+    collect_frames_dir: data/objectnav/raw3d

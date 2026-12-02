@@ -1,0 +1,19 @@
+# @package _global_
+
+defaults:
+  - target
+  - _self_
+
+habitat:
+  simulator:
+    type: Sim-v0
+  dataset:
+    type: ObjectNavHM3DV1-v0
+    data_path: data/objectnav/hm3d/v1/{split}/{split}.json.gz
+    scenes_dir: data/scene_datasets/hm3d_v0.2
+
+habitat_baselines:
+  num_environments: 20
+  tensorboard_dir: runs/objectnav-target-hm3d-v1
+  checkpoint_folder: checkpoints/objectnav-target-hm3d-v1
+  video_dir: videos/objectnav-target-hm3d-v1
