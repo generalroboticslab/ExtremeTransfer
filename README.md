@@ -6,7 +6,7 @@
 Duke University, [General Robotics Lab](http://generalroboticslab.com/)
 
 [![Project Page](https://img.shields.io/badge/Project%20Page-555555)](https://generalroboticslab.com/ExtremeTransfer)
-[![arXiv](https://img.shields.io/badge/arXiv-b31b1b)](https://arxiv.org/)
+[![arXiv:2612.04066](https://img.shields.io/badge/arXiv-2612.04066-b31b1b)](https://arxiv.org/abs/2612.04066)
 [![ObjectNav notebook](https://img.shields.io/badge/Jupyter-Notebook-F37626)](examples/objectnav.ipynb)
 
 ![Overview of navigation policy transfer from symbolic maps to Habitat scenes](docs/teaser.png)
@@ -100,7 +100,7 @@ For common issues, see [Troubleshooting](docs/troubleshooting.md)
 @article{zhang2026extreme,
   title   = {From Symbols to Scenes: Navigation Policy Transfer Across Extreme Visual Gaps},
   author  = {Zhang, Lingyu and Chen, Boyuan},
-  journal = {arXiv preprint},
+  journal = {arXiv preprint arXiv:2612.04066},
   year    = {2026}
 }
 ```
